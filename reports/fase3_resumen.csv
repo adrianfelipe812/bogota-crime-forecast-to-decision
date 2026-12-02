@@ -1,0 +1,13 @@
+h,politica,exceso_medio,exceso_mediano,origenes
+1,estocastica,0.0305,0.0256,37.0
+1,estocastica_comun,0.0304,0.0258,37.0
+1,proporcional_lgbm,0.0316,0.028,37.0
+1,proporcional_mm3,0.0304,0.0258,37.0
+1,ultimo_mes,0.0268,0.0201,37.0
+1,uniforme,0.1985,0.2035,37.0
+3,estocastica,0.0454,0.0384,37.0
+3,estocastica_comun,0.045,0.0388,37.0
+3,proporcional_lgbm,0.0448,0.0392,37.0
+3,proporcional_mm3,0.045,0.0388,37.0
+3,ultimo_mes,0.0479,0.0341,37.0
+3,uniforme,0.1982,0.1991,37.0

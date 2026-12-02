@@ -1,0 +1,229 @@
+h,politica,localidad,cob_demanda,asignado_sobre_demanda
+1,estocastica,Antonio Nariño,0.9345,1.0057
+1,estocastica,Barrios Unidos,0.9526,1.015
+1,estocastica,Bosa,0.9366,1.0118
+1,estocastica,Candelaria,0.8688,1.0148
+1,estocastica,Chapinero,0.9521,1.0173
+1,estocastica,Ciudad Bolívar,0.937,1.0232
+1,estocastica,Engativá,0.9593,1.0205
+1,estocastica,Fontibón,0.9565,1.0285
+1,estocastica,Kennedy,0.9668,1.0288
+1,estocastica,Los Mártires,0.8399,1.0242
+1,estocastica,Puente Aranda,0.9469,1.0113
+1,estocastica,Rafael Uribe Uribe,0.944,1.0168
+1,estocastica,San Cristóbal,0.9395,1.0192
+1,estocastica,Santa Fe,0.9053,0.9984
+1,estocastica,Suba,0.955,1.0219
+1,estocastica,Teusaquillo,0.9187,1.0097
+1,estocastica,Tunjuelito,0.9254,1.0213
+1,estocastica,Usaquén,0.9369,1.0251
+1,estocastica,Usme,0.9501,1.0382
+1,estocastica_comun,Antonio Nariño,0.9345,1.0057
+1,estocastica_comun,Barrios Unidos,0.9525,1.0148
+1,estocastica_comun,Bosa,0.9365,1.0115
+1,estocastica_comun,Candelaria,0.8671,1.0123
+1,estocastica_comun,Chapinero,0.9529,1.0188
+1,estocastica_comun,Ciudad Bolívar,0.9373,1.0236
+1,estocastica_comun,Engativá,0.9596,1.0208
+1,estocastica_comun,Fontibón,0.957,1.0291
+1,estocastica_comun,Kennedy,0.9672,1.0292
+1,estocastica_comun,Los Mártires,0.8383,1.0199
+1,estocastica_comun,Puente Aranda,0.9472,1.0114
+1,estocastica_comun,Rafael Uribe Uribe,0.9437,1.0164
+1,estocastica_comun,San Cristóbal,0.9399,1.0198
+1,estocastica_comun,Santa Fe,0.9051,0.998
+1,estocastica_comun,Suba,0.9552,1.0221
+1,estocastica_comun,Teusaquillo,0.9187,1.0098
+1,estocastica_comun,Tunjuelito,0.9257,1.0216
+1,estocastica_comun,Usaquén,0.9373,1.0257
+1,estocastica_comun,Usme,0.9506,1.039
+1,proporcional_lgbm,Antonio Nariño,0.9463,1.0328
+1,proporcional_lgbm,Barrios Unidos,0.9556,1.0222
+1,proporcional_lgbm,Bosa,0.9408,1.019
+1,proporcional_lgbm,Candelaria,0.8619,0.9985
+1,proporcional_lgbm,Chapinero,0.9517,1.0168
+1,proporcional_lgbm,Ciudad Bolívar,0.9447,1.0343
+1,proporcional_lgbm,Engativá,0.9587,1.0198
+1,proporcional_lgbm,Fontibón,0.9587,1.0409
+1,proporcional_lgbm,Kennedy,0.9668,1.0372
+1,proporcional_lgbm,Los Mártires,0.8299,1.018
+1,proporcional_lgbm,Puente Aranda,0.9382,1.0007
+1,proporcional_lgbm,Rafael Uribe Uribe,0.9478,1.0257
+1,proporcional_lgbm,San Cristóbal,0.9469,1.0417
+1,proporcional_lgbm,Santa Fe,0.9023,0.9735
+1,proporcional_lgbm,Suba,0.9545,1.0188
+1,proporcional_lgbm,Teusaquillo,0.9098,1.0003
+1,proporcional_lgbm,Tunjuelito,0.9277,1.0164
+1,proporcional_lgbm,Usaquén,0.9295,1.0174
+1,proporcional_lgbm,Usme,0.9553,1.0501
+1,proporcional_mm3,Antonio Nariño,0.9345,1.0057
+1,proporcional_mm3,Barrios Unidos,0.9525,1.0148
+1,proporcional_mm3,Bosa,0.9365,1.0115
+1,proporcional_mm3,Candelaria,0.8671,1.0123
+1,proporcional_mm3,Chapinero,0.9529,1.0188
+1,proporcional_mm3,Ciudad Bolívar,0.9373,1.0236
+1,proporcional_mm3,Engativá,0.9596,1.0208
+1,proporcional_mm3,Fontibón,0.957,1.0291
+1,proporcional_mm3,Kennedy,0.9672,1.0292
+1,proporcional_mm3,Los Mártires,0.8383,1.0199
+1,proporcional_mm3,Puente Aranda,0.9472,1.0114
+1,proporcional_mm3,Rafael Uribe Uribe,0.9437,1.0164
+1,proporcional_mm3,San Cristóbal,0.9399,1.0198
+1,proporcional_mm3,Santa Fe,0.9051,0.998
+1,proporcional_mm3,Suba,0.9552,1.0221
+1,proporcional_mm3,Teusaquillo,0.9187,1.0098
+1,proporcional_mm3,Tunjuelito,0.9257,1.0216
+1,proporcional_mm3,Usaquén,0.9373,1.0257
+1,proporcional_mm3,Usme,0.9506,1.039
+1,ultimo_mes,Antonio Nariño,0.9176,1.0106
+1,ultimo_mes,Barrios Unidos,0.954,1.0155
+1,ultimo_mes,Bosa,0.942,1.0144
+1,ultimo_mes,Candelaria,0.8588,1.0188
+1,ultimo_mes,Chapinero,0.9475,1.0173
+1,ultimo_mes,Ciudad Bolívar,0.9375,1.022
+1,ultimo_mes,Engativá,0.9575,1.0201
+1,ultimo_mes,Fontibón,0.9538,1.0259
+1,ultimo_mes,Kennedy,0.9606,1.0237
+1,ultimo_mes,Los Mártires,0.8786,1.0331
+1,ultimo_mes,Puente Aranda,0.9535,1.0185
+1,ultimo_mes,Rafael Uribe Uribe,0.9381,1.0118
+1,ultimo_mes,San Cristóbal,0.9388,1.0182
+1,ultimo_mes,Santa Fe,0.9301,1.0018
+1,ultimo_mes,Suba,0.9581,1.0225
+1,ultimo_mes,Teusaquillo,0.9314,1.0092
+1,ultimo_mes,Tunjuelito,0.9377,1.0174
+1,ultimo_mes,Usaquén,0.9363,1.0201
+1,ultimo_mes,Usme,0.941,1.0312
+1,uniforme,Antonio Nariño,1.0,2.8035
+1,uniforme,Barrios Unidos,0.9994,1.304
+1,uniforme,Bosa,0.9875,1.1795
+1,uniforme,Candelaria,1.0,4.6572
+1,uniforme,Chapinero,0.619,0.6194
+1,uniforme,Ciudad Bolívar,0.9997,1.3357
+1,uniforme,Engativá,0.5498,0.5498
+1,uniforme,Fontibón,0.8676,0.8802
+1,uniforme,Kennedy,0.5599,0.5599
+1,uniforme,Los Mártires,0.7394,0.8577
+1,uniforme,Puente Aranda,0.968,1.1156
+1,uniforme,Rafael Uribe Uribe,1.0,1.7037
+1,uniforme,San Cristóbal,1.0,2.0828
+1,uniforme,Santa Fe,0.8403,0.865
+1,uniforme,Suba,0.5077,0.5077
+1,uniforme,Teusaquillo,0.8024,0.8255
+1,uniforme,Tunjuelito,1.0,2.8201
+1,uniforme,Usaquén,0.8421,0.8584
+1,uniforme,Usme,1.0,2.7084
+3,estocastica,Antonio Nariño,0.9342,1.0356
+3,estocastica,Barrios Unidos,0.9538,1.0398
+3,estocastica,Bosa,0.9291,1.0259
+3,estocastica,Candelaria,0.8458,0.9931
+3,estocastica,Chapinero,0.9409,1.0426
+3,estocastica,Ciudad Bolívar,0.9264,1.041
+3,estocastica,Engativá,0.9679,1.0422
+3,estocastica,Fontibón,0.956,1.0392
+3,estocastica,Kennedy,0.9691,1.0645
+3,estocastica,Los Mártires,0.8056,1.0429
+3,estocastica,Puente Aranda,0.945,1.0077
+3,estocastica,Rafael Uribe Uribe,0.935,1.0469
+3,estocastica,San Cristóbal,0.9428,1.0303
+3,estocastica,Santa Fe,0.8733,1.026
+3,estocastica,Suba,0.9556,1.0469
+3,estocastica,Teusaquillo,0.9024,1.023
+3,estocastica,Tunjuelito,0.9105,1.0295
+3,estocastica,Usaquén,0.9435,1.0286
+3,estocastica,Usme,0.9452,1.051
+3,estocastica_comun,Antonio Nariño,0.9345,1.0359
+3,estocastica_comun,Barrios Unidos,0.953,1.0389
+3,estocastica_comun,Bosa,0.9291,1.0253
+3,estocastica_comun,Candelaria,0.8434,0.9876
+3,estocastica_comun,Chapinero,0.9439,1.0469
+3,estocastica_comun,Ciudad Bolívar,0.9268,1.0415
+3,estocastica_comun,Engativá,0.9686,1.0435
+3,estocastica_comun,Fontibón,0.9576,1.0417
+3,estocastica_comun,Kennedy,0.9703,1.0655
+3,estocastica_comun,Los Mártires,0.8007,1.0311
+3,estocastica_comun,Puente Aranda,0.9459,1.0083
+3,estocastica_comun,Rafael Uribe Uribe,0.9338,1.0455
+3,estocastica_comun,San Cristóbal,0.9441,1.0315
+3,estocastica_comun,Santa Fe,0.8724,1.0231
+3,estocastica_comun,Suba,0.9562,1.0476
+3,estocastica_comun,Teusaquillo,0.9023,1.0229
+3,estocastica_comun,Tunjuelito,0.91,1.0293
+3,estocastica_comun,Usaquén,0.945,1.0309
+3,estocastica_comun,Usme,0.9465,1.0539
+3,proporcional_lgbm,Antonio Nariño,0.946,1.0635
+3,proporcional_lgbm,Barrios Unidos,0.9569,1.0457
+3,proporcional_lgbm,Bosa,0.9337,1.0309
+3,proporcional_lgbm,Candelaria,0.8396,0.9781
+3,proporcional_lgbm,Chapinero,0.9404,1.044
+3,proporcional_lgbm,Ciudad Bolívar,0.9382,1.0515
+3,proporcional_lgbm,Engativá,0.9688,1.044
+3,proporcional_lgbm,Fontibón,0.9614,1.0504
+3,proporcional_lgbm,Kennedy,0.9716,1.0766
+3,proporcional_lgbm,Los Mártires,0.8026,1.0353
+3,proporcional_lgbm,Puente Aranda,0.9372,1.0002
+3,proporcional_lgbm,Rafael Uribe Uribe,0.9409,1.0565
+3,proporcional_lgbm,San Cristóbal,0.958,1.052
+3,proporcional_lgbm,Santa Fe,0.8655,0.9931
+3,proporcional_lgbm,Suba,0.9583,1.0433
+3,proporcional_lgbm,Teusaquillo,0.8903,1.0072
+3,proporcional_lgbm,Tunjuelito,0.917,1.0281
+3,proporcional_lgbm,Usaquén,0.9394,1.024
+3,proporcional_lgbm,Usme,0.9494,1.0711
+3,proporcional_mm3,Antonio Nariño,0.9345,1.0359
+3,proporcional_mm3,Barrios Unidos,0.953,1.0389
+3,proporcional_mm3,Bosa,0.9291,1.0253
+3,proporcional_mm3,Candelaria,0.8434,0.9876
+3,proporcional_mm3,Chapinero,0.9439,1.0469
+3,proporcional_mm3,Ciudad Bolívar,0.9268,1.0415
+3,proporcional_mm3,Engativá,0.9686,1.0435
+3,proporcional_mm3,Fontibón,0.9576,1.0417
+3,proporcional_mm3,Kennedy,0.9703,1.0655
+3,proporcional_mm3,Los Mártires,0.8007,1.0311
+3,proporcional_mm3,Puente Aranda,0.9459,1.0083
+3,proporcional_mm3,Rafael Uribe Uribe,0.9338,1.0455
+3,proporcional_mm3,San Cristóbal,0.9441,1.0315
+3,proporcional_mm3,Santa Fe,0.8724,1.0231
+3,proporcional_mm3,Suba,0.9562,1.0476
+3,proporcional_mm3,Teusaquillo,0.9023,1.0229
+3,proporcional_mm3,Tunjuelito,0.91,1.0293
+3,proporcional_mm3,Usaquén,0.945,1.0309
+3,proporcional_mm3,Usme,0.9465,1.0539
+3,ultimo_mes,Antonio Nariño,0.9402,1.0459
+3,ultimo_mes,Barrios Unidos,0.9511,1.0388
+3,ultimo_mes,Bosa,0.9293,1.0281
+3,ultimo_mes,Candelaria,0.8393,1.0054
+3,ultimo_mes,Chapinero,0.9469,1.0411
+3,ultimo_mes,Ciudad Bolívar,0.9237,1.038
+3,ultimo_mes,Engativá,0.9656,1.0428
+3,ultimo_mes,Fontibón,0.9561,1.0392
+3,ultimo_mes,Kennedy,0.9671,1.0583
+3,ultimo_mes,Los Mártires,0.7969,1.0428
+3,ultimo_mes,Puente Aranda,0.94,1.0154
+3,ultimo_mes,Rafael Uribe Uribe,0.9368,1.0454
+3,ultimo_mes,San Cristóbal,0.9463,1.0307
+3,ultimo_mes,Santa Fe,0.8691,1.0249
+3,ultimo_mes,Suba,0.9547,1.0489
+3,ultimo_mes,Teusaquillo,0.8916,1.0226
+3,ultimo_mes,Tunjuelito,0.9095,1.0285
+3,ultimo_mes,Usaquén,0.9351,1.0279
+3,ultimo_mes,Usme,0.9333,1.0496
+3,uniforme,Antonio Nariño,1.0,2.892
+3,uniforme,Barrios Unidos,1.0,1.3329
+3,uniforme,Bosa,0.9888,1.1941
+3,uniforme,Candelaria,1.0,4.5828
+3,uniforme,Chapinero,0.6341,0.6346
+3,uniforme,Ciudad Bolívar,0.9961,1.3621
+3,uniforme,Engativá,0.562,0.562
+3,uniforme,Fontibón,0.8771,0.8905
+3,uniforme,Kennedy,0.5803,0.5803
+3,uniforme,Los Mártires,0.7459,0.8704
+3,uniforme,Puente Aranda,0.9661,1.121
+3,uniforme,Rafael Uribe Uribe,1.0,1.7558
+3,uniforme,San Cristóbal,1.0,2.101
+3,uniforme,Santa Fe,0.8451,0.8809
+3,uniforme,Suba,0.5206,0.5206
+3,uniforme,Teusaquillo,0.8072,0.8352
+3,uniforme,Tunjuelito,1.0,2.8488
+3,uniforme,Usaquén,0.8489,0.8605
+3,uniforme,Usme,1.0,2.7532

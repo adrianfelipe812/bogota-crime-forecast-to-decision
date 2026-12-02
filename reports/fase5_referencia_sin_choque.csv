@@ -1,0 +1,3 @@
+,cobertura_80,bajo_q10,sobre_q90,ancho_rel,ancho_inf,ancho_sup,pinball,filas,cob_ic_lo,cob_ic_hi
+con_choque,0.8746,0.0801,0.0453,0.7173,0.3227,0.3946,35.9942,4218.0,0.8421,0.9102
+sin_choque,0.7949,0.1591,0.046,0.6385,0.249,0.3895,36.1697,4218.0,0.7295,0.8579

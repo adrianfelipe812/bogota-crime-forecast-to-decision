@@ -1,0 +1,7 @@
+comparacion,dif_WAPE,ic95_lo,ic95_hi,frac_remuestreos_a_favor
+media_movil_3 - naive,-0.0084,-0.01843,0.00045,0.96875
+media_movil_3 - media_movil_12,-0.01839,-0.04751,0.00623,0.9175
+media_movil_3 - ets_amortiguado,-0.01057,-0.02542,0.00573,0.8915
+media_movil_3 - deriva_estacional,-0.02723,-0.05321,0.00213,0.96525
+media_movil_3 - naive_estacional,-0.09538,-0.13734,-0.05409,1.0
+media_movil_3 - naive (solo h=1),0.00443,-0.0097,0.02177,0.3135

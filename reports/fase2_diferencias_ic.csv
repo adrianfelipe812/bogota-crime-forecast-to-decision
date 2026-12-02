@@ -1,0 +1,5 @@
+comparacion,metrica,diferencia,ic95_lo,ic95_hi,frac_a_favor
+lgbm_cruzado - base_prob_centrado,pinball relativo,0.00565,-0.00342,0.01403,0.11225
+lgbm_cruzado_cqr - base_prob_centrado,pinball relativo,0.01005,-0.00286,0.0234,0.07025
+mm3_conformal - base_prob_centrado,pinball relativo,0.0018,-0.00103,0.0049,0.129
+lgbm_cruzado_cqr - mm3_conformal,pinball relativo,0.00825,-0.00282,0.02054,0.09225

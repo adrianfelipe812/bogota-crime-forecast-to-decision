@@ -1,0 +1,457 @@
+modelo,localidad,h,n,cobertura,ic_lo,ic_hi
+base_prob_centrado,Antonio Nariño,1,37,0.8919,0.7529,0.9571
+base_prob_centrado,Antonio Nariño,2,37,0.9459,0.823,0.985
+base_prob_centrado,Antonio Nariño,3,37,0.8919,0.7529,0.9571
+base_prob_centrado,Antonio Nariño,4,37,0.8649,0.7202,0.9409
+base_prob_centrado,Antonio Nariño,5,37,0.8378,0.6886,0.9235
+base_prob_centrado,Antonio Nariño,6,37,0.8919,0.7529,0.9571
+base_prob_centrado,Barrios Unidos,1,37,0.8919,0.7529,0.9571
+base_prob_centrado,Barrios Unidos,2,37,0.9459,0.823,0.985
+base_prob_centrado,Barrios Unidos,3,37,0.9459,0.823,0.985
+base_prob_centrado,Barrios Unidos,4,37,0.9189,0.787,0.972
+base_prob_centrado,Barrios Unidos,5,37,0.9189,0.787,0.972
+base_prob_centrado,Barrios Unidos,6,37,0.9459,0.823,0.985
+base_prob_centrado,Bosa,1,37,0.9189,0.787,0.972
+base_prob_centrado,Bosa,2,37,1.0,0.9059,1.0
+base_prob_centrado,Bosa,3,37,0.9459,0.823,0.985
+base_prob_centrado,Bosa,4,37,0.9189,0.787,0.972
+base_prob_centrado,Bosa,5,37,0.8919,0.7529,0.9571
+base_prob_centrado,Bosa,6,37,0.8649,0.7202,0.9409
+base_prob_centrado,Candelaria,1,37,0.5676,0.4091,0.7133
+base_prob_centrado,Candelaria,2,37,0.5946,0.4349,0.7365
+base_prob_centrado,Candelaria,3,37,0.7027,0.5422,0.8251
+base_prob_centrado,Candelaria,4,37,0.7297,0.5702,0.846
+base_prob_centrado,Candelaria,5,37,0.7027,0.5422,0.8251
+base_prob_centrado,Candelaria,6,37,0.7568,0.5988,0.8664
+base_prob_centrado,Chapinero,1,37,0.8919,0.7529,0.9571
+base_prob_centrado,Chapinero,2,37,0.9189,0.787,0.972
+base_prob_centrado,Chapinero,3,37,0.9459,0.823,0.985
+base_prob_centrado,Chapinero,4,37,0.8649,0.7202,0.9409
+base_prob_centrado,Chapinero,5,37,0.8919,0.7529,0.9571
+base_prob_centrado,Chapinero,6,37,0.8919,0.7529,0.9571
+base_prob_centrado,Ciudad Bolívar,1,37,0.8919,0.7529,0.9571
+base_prob_centrado,Ciudad Bolívar,2,37,0.8649,0.7202,0.9409
+base_prob_centrado,Ciudad Bolívar,3,37,0.8919,0.7529,0.9571
+base_prob_centrado,Ciudad Bolívar,4,37,0.8649,0.7202,0.9409
+base_prob_centrado,Ciudad Bolívar,5,37,0.8649,0.7202,0.9409
+base_prob_centrado,Ciudad Bolívar,6,37,0.8919,0.7529,0.9571
+base_prob_centrado,Engativá,1,37,0.9189,0.787,0.972
+base_prob_centrado,Engativá,2,37,0.973,0.8618,0.9952
+base_prob_centrado,Engativá,3,37,0.973,0.8618,0.9952
+base_prob_centrado,Engativá,4,37,0.9189,0.787,0.972
+base_prob_centrado,Engativá,5,37,0.9189,0.787,0.972
+base_prob_centrado,Engativá,6,37,0.9459,0.823,0.985
+base_prob_centrado,Fontibón,1,37,0.8919,0.7529,0.9571
+base_prob_centrado,Fontibón,2,37,0.9459,0.823,0.985
+base_prob_centrado,Fontibón,3,37,1.0,0.9059,1.0
+base_prob_centrado,Fontibón,4,37,1.0,0.9059,1.0
+base_prob_centrado,Fontibón,5,37,1.0,0.9059,1.0
+base_prob_centrado,Fontibón,6,37,1.0,0.9059,1.0
+base_prob_centrado,Kennedy,1,37,0.973,0.8618,0.9952
+base_prob_centrado,Kennedy,2,37,0.973,0.8618,0.9952
+base_prob_centrado,Kennedy,3,37,1.0,0.9059,1.0
+base_prob_centrado,Kennedy,4,37,0.973,0.8618,0.9952
+base_prob_centrado,Kennedy,5,37,0.973,0.8618,0.9952
+base_prob_centrado,Kennedy,6,37,0.973,0.8618,0.9952
+base_prob_centrado,Los Mártires,1,37,0.5676,0.4091,0.7133
+base_prob_centrado,Los Mártires,2,37,0.5676,0.4091,0.7133
+base_prob_centrado,Los Mártires,3,37,0.5676,0.4091,0.7133
+base_prob_centrado,Los Mártires,4,37,0.6486,0.4876,0.7817
+base_prob_centrado,Los Mártires,5,37,0.5135,0.3589,0.6655
+base_prob_centrado,Los Mártires,6,37,0.5676,0.4091,0.7133
+base_prob_centrado,Puente Aranda,1,37,0.8919,0.7529,0.9571
+base_prob_centrado,Puente Aranda,2,37,0.9189,0.787,0.972
+base_prob_centrado,Puente Aranda,3,37,0.973,0.8618,0.9952
+base_prob_centrado,Puente Aranda,4,37,0.9459,0.823,0.985
+base_prob_centrado,Puente Aranda,5,37,0.9459,0.823,0.985
+base_prob_centrado,Puente Aranda,6,37,0.9459,0.823,0.985
+base_prob_centrado,Rafael Uribe Uribe,1,37,0.8649,0.7202,0.9409
+base_prob_centrado,Rafael Uribe Uribe,2,37,0.8649,0.7202,0.9409
+base_prob_centrado,Rafael Uribe Uribe,3,37,0.8108,0.6579,0.9052
+base_prob_centrado,Rafael Uribe Uribe,4,37,0.8108,0.6579,0.9052
+base_prob_centrado,Rafael Uribe Uribe,5,37,0.8108,0.6579,0.9052
+base_prob_centrado,Rafael Uribe Uribe,6,37,0.7568,0.5988,0.8664
+base_prob_centrado,San Cristóbal,1,37,0.9189,0.787,0.972
+base_prob_centrado,San Cristóbal,2,37,0.9459,0.823,0.985
+base_prob_centrado,San Cristóbal,3,37,0.973,0.8618,0.9952
+base_prob_centrado,San Cristóbal,4,37,1.0,0.9059,1.0
+base_prob_centrado,San Cristóbal,5,37,1.0,0.9059,1.0
+base_prob_centrado,San Cristóbal,6,37,1.0,0.9059,1.0
+base_prob_centrado,Santa Fe,1,37,0.8108,0.6579,0.9052
+base_prob_centrado,Santa Fe,2,37,0.7027,0.5422,0.8251
+base_prob_centrado,Santa Fe,3,37,0.6757,0.5146,0.8037
+base_prob_centrado,Santa Fe,4,37,0.7297,0.5702,0.846
+base_prob_centrado,Santa Fe,5,37,0.7027,0.5422,0.8251
+base_prob_centrado,Santa Fe,6,37,0.7568,0.5988,0.8664
+base_prob_centrado,Suba,1,37,0.8919,0.7529,0.9571
+base_prob_centrado,Suba,2,37,0.973,0.8618,0.9952
+base_prob_centrado,Suba,3,37,0.973,0.8618,0.9952
+base_prob_centrado,Suba,4,37,0.9189,0.787,0.972
+base_prob_centrado,Suba,5,37,0.9189,0.787,0.972
+base_prob_centrado,Suba,6,37,0.8919,0.7529,0.9571
+base_prob_centrado,Teusaquillo,1,37,0.7297,0.5702,0.846
+base_prob_centrado,Teusaquillo,2,37,0.7838,0.628,0.8861
+base_prob_centrado,Teusaquillo,3,37,0.9189,0.787,0.972
+base_prob_centrado,Teusaquillo,4,37,0.9459,0.823,0.985
+base_prob_centrado,Teusaquillo,5,37,0.9189,0.787,0.972
+base_prob_centrado,Teusaquillo,6,37,0.8919,0.7529,0.9571
+base_prob_centrado,Tunjuelito,1,37,0.8649,0.7202,0.9409
+base_prob_centrado,Tunjuelito,2,37,0.8649,0.7202,0.9409
+base_prob_centrado,Tunjuelito,3,37,0.8378,0.6886,0.9235
+base_prob_centrado,Tunjuelito,4,37,0.7838,0.628,0.8861
+base_prob_centrado,Tunjuelito,5,37,0.7838,0.628,0.8861
+base_prob_centrado,Tunjuelito,6,37,0.7568,0.5988,0.8664
+base_prob_centrado,Usaquén,1,37,0.8919,0.7529,0.9571
+base_prob_centrado,Usaquén,2,37,0.9189,0.787,0.972
+base_prob_centrado,Usaquén,3,37,0.973,0.8618,0.9952
+base_prob_centrado,Usaquén,4,37,0.973,0.8618,0.9952
+base_prob_centrado,Usaquén,5,37,1.0,0.9059,1.0
+base_prob_centrado,Usaquén,6,37,1.0,0.9059,1.0
+base_prob_centrado,Usme,1,37,0.8919,0.7529,0.9571
+base_prob_centrado,Usme,2,37,0.9189,0.787,0.972
+base_prob_centrado,Usme,3,37,0.973,0.8618,0.9952
+base_prob_centrado,Usme,4,37,0.973,0.8618,0.9952
+base_prob_centrado,Usme,5,37,0.8919,0.7529,0.9571
+base_prob_centrado,Usme,6,37,0.9459,0.823,0.985
+lgbm_cruzado,Antonio Nariño,1,37,0.6486,0.4876,0.7817
+lgbm_cruzado,Antonio Nariño,2,37,0.5946,0.4349,0.7365
+lgbm_cruzado,Antonio Nariño,3,37,0.5135,0.3589,0.6655
+lgbm_cruzado,Antonio Nariño,4,37,0.5405,0.3838,0.6896
+lgbm_cruzado,Antonio Nariño,5,37,0.4865,0.3345,0.6411
+lgbm_cruzado,Antonio Nariño,6,37,0.4865,0.3345,0.6411
+lgbm_cruzado,Barrios Unidos,1,37,0.6757,0.5146,0.8037
+lgbm_cruzado,Barrios Unidos,2,37,0.6216,0.461,0.7594
+lgbm_cruzado,Barrios Unidos,3,37,0.6216,0.461,0.7594
+lgbm_cruzado,Barrios Unidos,4,37,0.4324,0.2867,0.5909
+lgbm_cruzado,Barrios Unidos,5,37,0.4595,0.3104,0.6162
+lgbm_cruzado,Barrios Unidos,6,37,0.4595,0.3104,0.6162
+lgbm_cruzado,Bosa,1,37,0.5405,0.3838,0.6896
+lgbm_cruzado,Bosa,2,37,0.5946,0.4349,0.7365
+lgbm_cruzado,Bosa,3,37,0.6486,0.4876,0.7817
+lgbm_cruzado,Bosa,4,37,0.6486,0.4876,0.7817
+lgbm_cruzado,Bosa,5,37,0.6216,0.461,0.7594
+lgbm_cruzado,Bosa,6,37,0.5946,0.4349,0.7365
+lgbm_cruzado,Candelaria,1,37,0.6486,0.4876,0.7817
+lgbm_cruzado,Candelaria,2,37,0.6486,0.4876,0.7817
+lgbm_cruzado,Candelaria,3,37,0.7027,0.5422,0.8251
+lgbm_cruzado,Candelaria,4,37,0.7568,0.5988,0.8664
+lgbm_cruzado,Candelaria,5,37,0.7838,0.628,0.8861
+lgbm_cruzado,Candelaria,6,37,0.7568,0.5988,0.8664
+lgbm_cruzado,Chapinero,1,37,0.8919,0.7529,0.9571
+lgbm_cruzado,Chapinero,2,37,0.8108,0.6579,0.9052
+lgbm_cruzado,Chapinero,3,37,0.6486,0.4876,0.7817
+lgbm_cruzado,Chapinero,4,37,0.5676,0.4091,0.7133
+lgbm_cruzado,Chapinero,5,37,0.6216,0.461,0.7594
+lgbm_cruzado,Chapinero,6,37,0.6216,0.461,0.7594
+lgbm_cruzado,Ciudad Bolívar,1,37,0.4865,0.3345,0.6411
+lgbm_cruzado,Ciudad Bolívar,2,37,0.5405,0.3838,0.6896
+lgbm_cruzado,Ciudad Bolívar,3,37,0.5405,0.3838,0.6896
+lgbm_cruzado,Ciudad Bolívar,4,37,0.5135,0.3589,0.6655
+lgbm_cruzado,Ciudad Bolívar,5,37,0.4054,0.2635,0.5651
+lgbm_cruzado,Ciudad Bolívar,6,37,0.4865,0.3345,0.6411
+lgbm_cruzado,Engativá,1,37,0.7838,0.628,0.8861
+lgbm_cruzado,Engativá,2,37,0.6757,0.5146,0.8037
+lgbm_cruzado,Engativá,3,37,0.6486,0.4876,0.7817
+lgbm_cruzado,Engativá,4,37,0.5676,0.4091,0.7133
+lgbm_cruzado,Engativá,5,37,0.5405,0.3838,0.6896
+lgbm_cruzado,Engativá,6,37,0.5135,0.3589,0.6655
+lgbm_cruzado,Fontibón,1,37,0.7297,0.5702,0.846
+lgbm_cruzado,Fontibón,2,37,0.7297,0.5702,0.846
+lgbm_cruzado,Fontibón,3,37,0.7297,0.5702,0.846
+lgbm_cruzado,Fontibón,4,37,0.6486,0.4876,0.7817
+lgbm_cruzado,Fontibón,5,37,0.6757,0.5146,0.8037
+lgbm_cruzado,Fontibón,6,37,0.5405,0.3838,0.6896
+lgbm_cruzado,Kennedy,1,37,0.6757,0.5146,0.8037
+lgbm_cruzado,Kennedy,2,37,0.5405,0.3838,0.6896
+lgbm_cruzado,Kennedy,3,37,0.6486,0.4876,0.7817
+lgbm_cruzado,Kennedy,4,37,0.5946,0.4349,0.7365
+lgbm_cruzado,Kennedy,5,37,0.5676,0.4091,0.7133
+lgbm_cruzado,Kennedy,6,37,0.5135,0.3589,0.6655
+lgbm_cruzado,Los Mártires,1,37,0.5676,0.4091,0.7133
+lgbm_cruzado,Los Mártires,2,37,0.4595,0.3104,0.6162
+lgbm_cruzado,Los Mártires,3,37,0.4865,0.3345,0.6411
+lgbm_cruzado,Los Mártires,4,37,0.4865,0.3345,0.6411
+lgbm_cruzado,Los Mártires,5,37,0.4054,0.2635,0.5651
+lgbm_cruzado,Los Mártires,6,37,0.3514,0.2183,0.5124
+lgbm_cruzado,Puente Aranda,1,37,0.6486,0.4876,0.7817
+lgbm_cruzado,Puente Aranda,2,37,0.6486,0.4876,0.7817
+lgbm_cruzado,Puente Aranda,3,37,0.4865,0.3345,0.6411
+lgbm_cruzado,Puente Aranda,4,37,0.5135,0.3589,0.6655
+lgbm_cruzado,Puente Aranda,5,37,0.6216,0.461,0.7594
+lgbm_cruzado,Puente Aranda,6,37,0.4595,0.3104,0.6162
+lgbm_cruzado,Rafael Uribe Uribe,1,37,0.5946,0.4349,0.7365
+lgbm_cruzado,Rafael Uribe Uribe,2,37,0.5135,0.3589,0.6655
+lgbm_cruzado,Rafael Uribe Uribe,3,37,0.5405,0.3838,0.6896
+lgbm_cruzado,Rafael Uribe Uribe,4,37,0.4865,0.3345,0.6411
+lgbm_cruzado,Rafael Uribe Uribe,5,37,0.4054,0.2635,0.5651
+lgbm_cruzado,Rafael Uribe Uribe,6,37,0.4054,0.2635,0.5651
+lgbm_cruzado,San Cristóbal,1,37,0.6216,0.461,0.7594
+lgbm_cruzado,San Cristóbal,2,37,0.6486,0.4876,0.7817
+lgbm_cruzado,San Cristóbal,3,37,0.7027,0.5422,0.8251
+lgbm_cruzado,San Cristóbal,4,37,0.5946,0.4349,0.7365
+lgbm_cruzado,San Cristóbal,5,37,0.4865,0.3345,0.6411
+lgbm_cruzado,San Cristóbal,6,37,0.5405,0.3838,0.6896
+lgbm_cruzado,Santa Fe,1,37,0.7838,0.628,0.8861
+lgbm_cruzado,Santa Fe,2,37,0.5946,0.4349,0.7365
+lgbm_cruzado,Santa Fe,3,37,0.5676,0.4091,0.7133
+lgbm_cruzado,Santa Fe,4,37,0.5676,0.4091,0.7133
+lgbm_cruzado,Santa Fe,5,37,0.5405,0.3838,0.6896
+lgbm_cruzado,Santa Fe,6,37,0.5405,0.3838,0.6896
+lgbm_cruzado,Suba,1,37,0.5946,0.4349,0.7365
+lgbm_cruzado,Suba,2,37,0.4054,0.2635,0.5651
+lgbm_cruzado,Suba,3,37,0.5405,0.3838,0.6896
+lgbm_cruzado,Suba,4,37,0.5405,0.3838,0.6896
+lgbm_cruzado,Suba,5,37,0.5405,0.3838,0.6896
+lgbm_cruzado,Suba,6,37,0.4324,0.2867,0.5909
+lgbm_cruzado,Teusaquillo,1,37,0.5946,0.4349,0.7365
+lgbm_cruzado,Teusaquillo,2,37,0.4865,0.3345,0.6411
+lgbm_cruzado,Teusaquillo,3,37,0.4324,0.2867,0.5909
+lgbm_cruzado,Teusaquillo,4,37,0.4054,0.2635,0.5651
+lgbm_cruzado,Teusaquillo,5,37,0.5405,0.3838,0.6896
+lgbm_cruzado,Teusaquillo,6,37,0.5135,0.3589,0.6655
+lgbm_cruzado,Tunjuelito,1,37,0.7027,0.5422,0.8251
+lgbm_cruzado,Tunjuelito,2,37,0.6757,0.5146,0.8037
+lgbm_cruzado,Tunjuelito,3,37,0.7027,0.5422,0.8251
+lgbm_cruzado,Tunjuelito,4,37,0.6757,0.5146,0.8037
+lgbm_cruzado,Tunjuelito,5,37,0.6486,0.4876,0.7817
+lgbm_cruzado,Tunjuelito,6,37,0.5946,0.4349,0.7365
+lgbm_cruzado,Usaquén,1,37,0.6216,0.461,0.7594
+lgbm_cruzado,Usaquén,2,37,0.6486,0.4876,0.7817
+lgbm_cruzado,Usaquén,3,37,0.6216,0.461,0.7594
+lgbm_cruzado,Usaquén,4,37,0.5946,0.4349,0.7365
+lgbm_cruzado,Usaquén,5,37,0.6757,0.5146,0.8037
+lgbm_cruzado,Usaquén,6,37,0.6486,0.4876,0.7817
+lgbm_cruzado,Usme,1,37,0.7027,0.5422,0.8251
+lgbm_cruzado,Usme,2,37,0.6486,0.4876,0.7817
+lgbm_cruzado,Usme,3,37,0.5135,0.3589,0.6655
+lgbm_cruzado,Usme,4,37,0.5135,0.3589,0.6655
+lgbm_cruzado,Usme,5,37,0.5405,0.3838,0.6896
+lgbm_cruzado,Usme,6,37,0.5405,0.3838,0.6896
+lgbm_cruzado_cqr,Antonio Nariño,1,37,0.7568,0.5988,0.8664
+lgbm_cruzado_cqr,Antonio Nariño,2,37,0.7568,0.5988,0.8664
+lgbm_cruzado_cqr,Antonio Nariño,3,37,0.7027,0.5422,0.8251
+lgbm_cruzado_cqr,Antonio Nariño,4,37,0.6486,0.4876,0.7817
+lgbm_cruzado_cqr,Antonio Nariño,5,37,0.6216,0.461,0.7594
+lgbm_cruzado_cqr,Antonio Nariño,6,37,0.6757,0.5146,0.8037
+lgbm_cruzado_cqr,Barrios Unidos,1,37,0.8378,0.6886,0.9235
+lgbm_cruzado_cqr,Barrios Unidos,2,37,0.8108,0.6579,0.9052
+lgbm_cruzado_cqr,Barrios Unidos,3,37,0.7838,0.628,0.8861
+lgbm_cruzado_cqr,Barrios Unidos,4,37,0.7027,0.5422,0.8251
+lgbm_cruzado_cqr,Barrios Unidos,5,37,0.7297,0.5702,0.846
+lgbm_cruzado_cqr,Barrios Unidos,6,37,0.7297,0.5702,0.846
+lgbm_cruzado_cqr,Bosa,1,37,0.7838,0.628,0.8861
+lgbm_cruzado_cqr,Bosa,2,37,0.7838,0.628,0.8861
+lgbm_cruzado_cqr,Bosa,3,37,0.7568,0.5988,0.8664
+lgbm_cruzado_cqr,Bosa,4,37,0.7027,0.5422,0.8251
+lgbm_cruzado_cqr,Bosa,5,37,0.7027,0.5422,0.8251
+lgbm_cruzado_cqr,Bosa,6,37,0.6486,0.4876,0.7817
+lgbm_cruzado_cqr,Candelaria,1,37,0.7568,0.5988,0.8664
+lgbm_cruzado_cqr,Candelaria,2,37,0.7838,0.628,0.8861
+lgbm_cruzado_cqr,Candelaria,3,37,0.8649,0.7202,0.9409
+lgbm_cruzado_cqr,Candelaria,4,37,0.8649,0.7202,0.9409
+lgbm_cruzado_cqr,Candelaria,5,37,0.8919,0.7529,0.9571
+lgbm_cruzado_cqr,Candelaria,6,37,0.8919,0.7529,0.9571
+lgbm_cruzado_cqr,Chapinero,1,37,0.973,0.8618,0.9952
+lgbm_cruzado_cqr,Chapinero,2,37,0.9189,0.787,0.972
+lgbm_cruzado_cqr,Chapinero,3,37,0.8649,0.7202,0.9409
+lgbm_cruzado_cqr,Chapinero,4,37,0.7568,0.5988,0.8664
+lgbm_cruzado_cqr,Chapinero,5,37,0.8108,0.6579,0.9052
+lgbm_cruzado_cqr,Chapinero,6,37,0.7838,0.628,0.8861
+lgbm_cruzado_cqr,Ciudad Bolívar,1,37,0.7838,0.628,0.8861
+lgbm_cruzado_cqr,Ciudad Bolívar,2,37,0.7027,0.5422,0.8251
+lgbm_cruzado_cqr,Ciudad Bolívar,3,37,0.7027,0.5422,0.8251
+lgbm_cruzado_cqr,Ciudad Bolívar,4,37,0.7297,0.5702,0.846
+lgbm_cruzado_cqr,Ciudad Bolívar,5,37,0.7297,0.5702,0.846
+lgbm_cruzado_cqr,Ciudad Bolívar,6,37,0.7568,0.5988,0.8664
+lgbm_cruzado_cqr,Engativá,1,37,0.8649,0.7202,0.9409
+lgbm_cruzado_cqr,Engativá,2,37,0.8649,0.7202,0.9409
+lgbm_cruzado_cqr,Engativá,3,37,0.8108,0.6579,0.9052
+lgbm_cruzado_cqr,Engativá,4,37,0.7027,0.5422,0.8251
+lgbm_cruzado_cqr,Engativá,5,37,0.7568,0.5988,0.8664
+lgbm_cruzado_cqr,Engativá,6,37,0.7838,0.628,0.8861
+lgbm_cruzado_cqr,Fontibón,1,37,0.8378,0.6886,0.9235
+lgbm_cruzado_cqr,Fontibón,2,37,0.8919,0.7529,0.9571
+lgbm_cruzado_cqr,Fontibón,3,37,0.8108,0.6579,0.9052
+lgbm_cruzado_cqr,Fontibón,4,37,0.8108,0.6579,0.9052
+lgbm_cruzado_cqr,Fontibón,5,37,0.7838,0.628,0.8861
+lgbm_cruzado_cqr,Fontibón,6,37,0.8108,0.6579,0.9052
+lgbm_cruzado_cqr,Kennedy,1,37,0.8378,0.6886,0.9235
+lgbm_cruzado_cqr,Kennedy,2,37,0.7838,0.628,0.8861
+lgbm_cruzado_cqr,Kennedy,3,37,0.7568,0.5988,0.8664
+lgbm_cruzado_cqr,Kennedy,4,37,0.7297,0.5702,0.846
+lgbm_cruzado_cqr,Kennedy,5,37,0.7027,0.5422,0.8251
+lgbm_cruzado_cqr,Kennedy,6,37,0.7297,0.5702,0.846
+lgbm_cruzado_cqr,Los Mártires,1,37,0.6486,0.4876,0.7817
+lgbm_cruzado_cqr,Los Mártires,2,37,0.6757,0.5146,0.8037
+lgbm_cruzado_cqr,Los Mártires,3,37,0.6486,0.4876,0.7817
+lgbm_cruzado_cqr,Los Mártires,4,37,0.6486,0.4876,0.7817
+lgbm_cruzado_cqr,Los Mártires,5,37,0.6216,0.461,0.7594
+lgbm_cruzado_cqr,Los Mártires,6,37,0.6216,0.461,0.7594
+lgbm_cruzado_cqr,Puente Aranda,1,37,0.6757,0.5146,0.8037
+lgbm_cruzado_cqr,Puente Aranda,2,37,0.7027,0.5422,0.8251
+lgbm_cruzado_cqr,Puente Aranda,3,37,0.7027,0.5422,0.8251
+lgbm_cruzado_cqr,Puente Aranda,4,37,0.6486,0.4876,0.7817
+lgbm_cruzado_cqr,Puente Aranda,5,37,0.7027,0.5422,0.8251
+lgbm_cruzado_cqr,Puente Aranda,6,37,0.6757,0.5146,0.8037
+lgbm_cruzado_cqr,Rafael Uribe Uribe,1,37,0.8108,0.6579,0.9052
+lgbm_cruzado_cqr,Rafael Uribe Uribe,2,37,0.7297,0.5702,0.846
+lgbm_cruzado_cqr,Rafael Uribe Uribe,3,37,0.7027,0.5422,0.8251
+lgbm_cruzado_cqr,Rafael Uribe Uribe,4,37,0.5676,0.4091,0.7133
+lgbm_cruzado_cqr,Rafael Uribe Uribe,5,37,0.6757,0.5146,0.8037
+lgbm_cruzado_cqr,Rafael Uribe Uribe,6,37,0.5676,0.4091,0.7133
+lgbm_cruzado_cqr,San Cristóbal,1,37,0.7838,0.628,0.8861
+lgbm_cruzado_cqr,San Cristóbal,2,37,0.7838,0.628,0.8861
+lgbm_cruzado_cqr,San Cristóbal,3,37,0.7838,0.628,0.8861
+lgbm_cruzado_cqr,San Cristóbal,4,37,0.7838,0.628,0.8861
+lgbm_cruzado_cqr,San Cristóbal,5,37,0.6486,0.4876,0.7817
+lgbm_cruzado_cqr,San Cristóbal,6,37,0.7568,0.5988,0.8664
+lgbm_cruzado_cqr,Santa Fe,1,37,0.8108,0.6579,0.9052
+lgbm_cruzado_cqr,Santa Fe,2,37,0.7838,0.628,0.8861
+lgbm_cruzado_cqr,Santa Fe,3,37,0.7568,0.5988,0.8664
+lgbm_cruzado_cqr,Santa Fe,4,37,0.6757,0.5146,0.8037
+lgbm_cruzado_cqr,Santa Fe,5,37,0.6757,0.5146,0.8037
+lgbm_cruzado_cqr,Santa Fe,6,37,0.7838,0.628,0.8861
+lgbm_cruzado_cqr,Suba,1,37,0.7838,0.628,0.8861
+lgbm_cruzado_cqr,Suba,2,37,0.7568,0.5988,0.8664
+lgbm_cruzado_cqr,Suba,3,37,0.7297,0.5702,0.846
+lgbm_cruzado_cqr,Suba,4,37,0.7027,0.5422,0.8251
+lgbm_cruzado_cqr,Suba,5,37,0.7297,0.5702,0.846
+lgbm_cruzado_cqr,Suba,6,37,0.7297,0.5702,0.846
+lgbm_cruzado_cqr,Teusaquillo,1,37,0.7568,0.5988,0.8664
+lgbm_cruzado_cqr,Teusaquillo,2,37,0.7568,0.5988,0.8664
+lgbm_cruzado_cqr,Teusaquillo,3,37,0.7297,0.5702,0.846
+lgbm_cruzado_cqr,Teusaquillo,4,37,0.6757,0.5146,0.8037
+lgbm_cruzado_cqr,Teusaquillo,5,37,0.7568,0.5988,0.8664
+lgbm_cruzado_cqr,Teusaquillo,6,37,0.7838,0.628,0.8861
+lgbm_cruzado_cqr,Tunjuelito,1,37,0.8919,0.7529,0.9571
+lgbm_cruzado_cqr,Tunjuelito,2,37,0.8378,0.6886,0.9235
+lgbm_cruzado_cqr,Tunjuelito,3,37,0.8649,0.7202,0.9409
+lgbm_cruzado_cqr,Tunjuelito,4,37,0.8649,0.7202,0.9409
+lgbm_cruzado_cqr,Tunjuelito,5,37,0.8919,0.7529,0.9571
+lgbm_cruzado_cqr,Tunjuelito,6,37,0.8378,0.6886,0.9235
+lgbm_cruzado_cqr,Usaquén,1,37,0.7838,0.628,0.8861
+lgbm_cruzado_cqr,Usaquén,2,37,0.8378,0.6886,0.9235
+lgbm_cruzado_cqr,Usaquén,3,37,0.8919,0.7529,0.9571
+lgbm_cruzado_cqr,Usaquén,4,37,0.8649,0.7202,0.9409
+lgbm_cruzado_cqr,Usaquén,5,37,0.7838,0.628,0.8861
+lgbm_cruzado_cqr,Usaquén,6,37,0.7838,0.628,0.8861
+lgbm_cruzado_cqr,Usme,1,37,0.8108,0.6579,0.9052
+lgbm_cruzado_cqr,Usme,2,37,0.8649,0.7202,0.9409
+lgbm_cruzado_cqr,Usme,3,37,0.7297,0.5702,0.846
+lgbm_cruzado_cqr,Usme,4,37,0.6486,0.4876,0.7817
+lgbm_cruzado_cqr,Usme,5,37,0.7027,0.5422,0.8251
+lgbm_cruzado_cqr,Usme,6,37,0.6486,0.4876,0.7817
+mm3_conformal,Antonio Nariño,1,37,0.8919,0.7529,0.9571
+mm3_conformal,Antonio Nariño,2,37,0.8108,0.6579,0.9052
+mm3_conformal,Antonio Nariño,3,37,0.8108,0.6579,0.9052
+mm3_conformal,Antonio Nariño,4,37,0.6757,0.5146,0.8037
+mm3_conformal,Antonio Nariño,5,37,0.7027,0.5422,0.8251
+mm3_conformal,Antonio Nariño,6,37,0.7027,0.5422,0.8251
+mm3_conformal,Barrios Unidos,1,37,0.8919,0.7529,0.9571
+mm3_conformal,Barrios Unidos,2,37,0.9189,0.787,0.972
+mm3_conformal,Barrios Unidos,3,37,0.9189,0.787,0.972
+mm3_conformal,Barrios Unidos,4,37,0.8919,0.7529,0.9571
+mm3_conformal,Barrios Unidos,5,37,0.8378,0.6886,0.9235
+mm3_conformal,Barrios Unidos,6,37,0.8378,0.6886,0.9235
+mm3_conformal,Bosa,1,37,0.8108,0.6579,0.9052
+mm3_conformal,Bosa,2,37,0.8108,0.6579,0.9052
+mm3_conformal,Bosa,3,37,0.8108,0.6579,0.9052
+mm3_conformal,Bosa,4,37,0.7568,0.5988,0.8664
+mm3_conformal,Bosa,5,37,0.7297,0.5702,0.846
+mm3_conformal,Bosa,6,37,0.7838,0.628,0.8861
+mm3_conformal,Candelaria,1,37,0.5405,0.3838,0.6896
+mm3_conformal,Candelaria,2,37,0.5135,0.3589,0.6655
+mm3_conformal,Candelaria,3,37,0.6216,0.461,0.7594
+mm3_conformal,Candelaria,4,37,0.6757,0.5146,0.8037
+mm3_conformal,Candelaria,5,37,0.6486,0.4876,0.7817
+mm3_conformal,Candelaria,6,37,0.7568,0.5988,0.8664
+mm3_conformal,Chapinero,1,37,0.8649,0.7202,0.9409
+mm3_conformal,Chapinero,2,37,0.8378,0.6886,0.9235
+mm3_conformal,Chapinero,3,37,0.8649,0.7202,0.9409
+mm3_conformal,Chapinero,4,37,0.7838,0.628,0.8861
+mm3_conformal,Chapinero,5,37,0.7568,0.5988,0.8664
+mm3_conformal,Chapinero,6,37,0.7027,0.5422,0.8251
+mm3_conformal,Ciudad Bolívar,1,37,0.7568,0.5988,0.8664
+mm3_conformal,Ciudad Bolívar,2,37,0.7568,0.5988,0.8664
+mm3_conformal,Ciudad Bolívar,3,37,0.7568,0.5988,0.8664
+mm3_conformal,Ciudad Bolívar,4,37,0.7297,0.5702,0.846
+mm3_conformal,Ciudad Bolívar,5,37,0.6757,0.5146,0.8037
+mm3_conformal,Ciudad Bolívar,6,37,0.7838,0.628,0.8861
+mm3_conformal,Engativá,1,37,0.8919,0.7529,0.9571
+mm3_conformal,Engativá,2,37,0.8649,0.7202,0.9409
+mm3_conformal,Engativá,3,37,0.8649,0.7202,0.9409
+mm3_conformal,Engativá,4,37,0.8649,0.7202,0.9409
+mm3_conformal,Engativá,5,37,0.8649,0.7202,0.9409
+mm3_conformal,Engativá,6,37,0.8378,0.6886,0.9235
+mm3_conformal,Fontibón,1,37,0.8919,0.7529,0.9571
+mm3_conformal,Fontibón,2,37,0.9189,0.787,0.972
+mm3_conformal,Fontibón,3,37,0.8919,0.7529,0.9571
+mm3_conformal,Fontibón,4,37,0.8919,0.7529,0.9571
+mm3_conformal,Fontibón,5,37,0.8919,0.7529,0.9571
+mm3_conformal,Fontibón,6,37,0.9189,0.787,0.972
+mm3_conformal,Kennedy,1,37,0.9189,0.787,0.972
+mm3_conformal,Kennedy,2,37,0.9459,0.823,0.985
+mm3_conformal,Kennedy,3,37,0.8649,0.7202,0.9409
+mm3_conformal,Kennedy,4,37,0.8378,0.6886,0.9235
+mm3_conformal,Kennedy,5,37,0.8378,0.6886,0.9235
+mm3_conformal,Kennedy,6,37,0.7838,0.628,0.8861
+mm3_conformal,Los Mártires,1,37,0.5946,0.4349,0.7365
+mm3_conformal,Los Mártires,2,37,0.5135,0.3589,0.6655
+mm3_conformal,Los Mártires,3,37,0.5405,0.3838,0.6896
+mm3_conformal,Los Mártires,4,37,0.5405,0.3838,0.6896
+mm3_conformal,Los Mártires,5,37,0.5405,0.3838,0.6896
+mm3_conformal,Los Mártires,6,37,0.5405,0.3838,0.6896
+mm3_conformal,Puente Aranda,1,37,0.8649,0.7202,0.9409
+mm3_conformal,Puente Aranda,2,37,0.8649,0.7202,0.9409
+mm3_conformal,Puente Aranda,3,37,0.9189,0.787,0.972
+mm3_conformal,Puente Aranda,4,37,0.8649,0.7202,0.9409
+mm3_conformal,Puente Aranda,5,37,0.7568,0.5988,0.8664
+mm3_conformal,Puente Aranda,6,37,0.7027,0.5422,0.8251
+mm3_conformal,Rafael Uribe Uribe,1,37,0.8378,0.6886,0.9235
+mm3_conformal,Rafael Uribe Uribe,2,37,0.7838,0.628,0.8861
+mm3_conformal,Rafael Uribe Uribe,3,37,0.7568,0.5988,0.8664
+mm3_conformal,Rafael Uribe Uribe,4,37,0.6486,0.4876,0.7817
+mm3_conformal,Rafael Uribe Uribe,5,37,0.6486,0.4876,0.7817
+mm3_conformal,Rafael Uribe Uribe,6,37,0.6216,0.461,0.7594
+mm3_conformal,San Cristóbal,1,37,0.8108,0.6579,0.9052
+mm3_conformal,San Cristóbal,2,37,0.8108,0.6579,0.9052
+mm3_conformal,San Cristóbal,3,37,0.8649,0.7202,0.9409
+mm3_conformal,San Cristóbal,4,37,0.8108,0.6579,0.9052
+mm3_conformal,San Cristóbal,5,37,0.7027,0.5422,0.8251
+mm3_conformal,San Cristóbal,6,37,0.7568,0.5988,0.8664
+mm3_conformal,Santa Fe,1,37,0.7297,0.5702,0.846
+mm3_conformal,Santa Fe,2,37,0.6486,0.4876,0.7817
+mm3_conformal,Santa Fe,3,37,0.6486,0.4876,0.7817
+mm3_conformal,Santa Fe,4,37,0.6216,0.461,0.7594
+mm3_conformal,Santa Fe,5,37,0.7027,0.5422,0.8251
+mm3_conformal,Santa Fe,6,37,0.7027,0.5422,0.8251
+mm3_conformal,Suba,1,37,0.8919,0.7529,0.9571
+mm3_conformal,Suba,2,37,0.8919,0.7529,0.9571
+mm3_conformal,Suba,3,37,0.9189,0.787,0.972
+mm3_conformal,Suba,4,37,0.8378,0.6886,0.9235
+mm3_conformal,Suba,5,37,0.8378,0.6886,0.9235
+mm3_conformal,Suba,6,37,0.8108,0.6579,0.9052
+mm3_conformal,Teusaquillo,1,37,0.6216,0.461,0.7594
+mm3_conformal,Teusaquillo,2,37,0.7027,0.5422,0.8251
+mm3_conformal,Teusaquillo,3,37,0.7568,0.5988,0.8664
+mm3_conformal,Teusaquillo,4,37,0.7297,0.5702,0.846
+mm3_conformal,Teusaquillo,5,37,0.7027,0.5422,0.8251
+mm3_conformal,Teusaquillo,6,37,0.7838,0.628,0.8861
+mm3_conformal,Tunjuelito,1,37,0.8108,0.6579,0.9052
+mm3_conformal,Tunjuelito,2,37,0.7838,0.628,0.8861
+mm3_conformal,Tunjuelito,3,37,0.7297,0.5702,0.846
+mm3_conformal,Tunjuelito,4,37,0.7838,0.628,0.8861
+mm3_conformal,Tunjuelito,5,37,0.7027,0.5422,0.8251
+mm3_conformal,Tunjuelito,6,37,0.7568,0.5988,0.8664
+mm3_conformal,Usaquén,1,37,0.8378,0.6886,0.9235
+mm3_conformal,Usaquén,2,37,0.8919,0.7529,0.9571
+mm3_conformal,Usaquén,3,37,0.9189,0.787,0.972
+mm3_conformal,Usaquén,4,37,0.9189,0.787,0.972
+mm3_conformal,Usaquén,5,37,0.9189,0.787,0.972
+mm3_conformal,Usaquén,6,37,0.9459,0.823,0.985
+mm3_conformal,Usme,1,37,0.8649,0.7202,0.9409
+mm3_conformal,Usme,2,37,0.9189,0.787,0.972
+mm3_conformal,Usme,3,37,0.8378,0.6886,0.9235
+mm3_conformal,Usme,4,37,0.8108,0.6579,0.9052
+mm3_conformal,Usme,5,37,0.7297,0.5702,0.846
+mm3_conformal,Usme,6,37,0.7297,0.5702,0.846

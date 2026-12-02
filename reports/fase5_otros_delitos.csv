@@ -1,0 +1,13 @@
+delito,casos_mes_2019,abril_2020,diciembre_2020,minimo,max_abs_placebo_2019
+Secuestro,0.3333,-1.0,inf,-1.0,inf
+Hurto de automotores,303.0833,-0.8088,-0.0618,-0.8088,0.2179
+Hurto a personas,10649.3333,-0.7669,-0.4034,-0.7669,0.1227
+Hurto a entidades financieras,4.5833,-0.75,-0.5833,-1.0,12.2222
+Hurto a residencias,825.0833,-0.7229,-0.1114,-0.7229,0.3689
+Hurto de motocicletas,346.5,-0.6819,0.1876,-0.6819,0.226
+Hurto a comercio,1553.25,-0.6712,-0.319,-0.6712,0.2009
+Lesiones personales,1898.8333,-0.6226,0.1747,-0.6226,0.547
+Homicidios,87.6667,-0.5368,-0.3168,-0.5368,0.3967
+Delitos sexuales,525.3333,-0.5286,-0.2275,-0.5906,0.4386
+Violencia intrafamiliar,3013.8333,-0.2988,-0.3438,-0.5028,0.6948
+Extorsión,75.6667,1.24,4.8207,-0.36,0.6985

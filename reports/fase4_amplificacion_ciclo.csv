@@ -1,0 +1,6 @@
+gamma,amplificacion_sim,amplificacion_teorica,meses_para_90pct
+0.0,1.0,1.0,
+0.05,1.0526,1.0526,4.0
+0.1,1.1111,1.1111,4.0
+0.2,1.25,1.25,5.0
+0.3,1.4286,1.4286,6.0

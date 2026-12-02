@@ -1,0 +1,6 @@
+# Solo para generar PDFs (scripts/11) y notebooks (scripts/12); el PDF necesita ademas Edge o Chrome instalado
+mistune>=3.0
+nbformat>=5.9
+nbclient>=0.10
+ipykernel>=6.29
+nbconvert>=7.0
