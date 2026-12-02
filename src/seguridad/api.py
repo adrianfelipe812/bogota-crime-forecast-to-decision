@@ -1,6 +1,6 @@
 """API minima (solo libreria estandar). Uso local:
 
-    set PYTHONPATH=src && python -m seguridad.api --puerto 8000
+    $env:PYTHONPATH="src;."; python -m seguridad.api --puerto 8000
 
 Rutas: /salud, /pronostico[?h=1..6][&localidad=Kennedy], /monitor.  Cada respuesta de pronostico incluye advertencias.
 La logica esta en `responder(ruta, proveedor)`, una funcion pura que se prueba sin red.

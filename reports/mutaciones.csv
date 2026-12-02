@@ -1,0 +1,8 @@
+archivo,mutacion,estado,ultima_linea
+src/seguridad/monitor.py,monitor: la base incluye el mes evaluado (se quita shift(1)),detectada,FAILED (failures=2)
+src/seguridad/monitor.py,monitor: la ventana de calibracion incluye el mes t,detectada,FAILED (failures=1)
+src/seguridad/monitor.py,monitor: umbral k sube de 4 a 6,detectada,FAILED (failures=1)
+src/seguridad/conformal.py,"conformal: fuga, la calibracion usa orígenes cuyo objetivo aun no se conoce",detectada,FAILED (failures=2)
+src/seguridad/conformal.py,conformal: cuantil de orden k+1 en lugar de k,detectada,FAILED (failures=3)
+src/seguridad/conformal.py,conformal: no se excluyen los meses imputados de la calibracion,detectada,FAILED (failures=2)
+src/seguridad/features.py,features: la base del origen s incluye el mes s (fuga hacia adelante),detectada,FAILED (failures=2)

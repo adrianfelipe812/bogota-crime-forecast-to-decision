@@ -2,7 +2,7 @@
 
 **Proyecto:** Seguridad en Bogotá: del pronóstico a la decisión
 **Autor:** Adrian Felipe Grateron Ramirez
-**Estado:** versión 2, corregida tras revisión independiente (Opus 5.5) · Fase 6 de 6
+**Estado:** versión 2, corregida tras revisión independiente · Fase 6 de 6
 **Diseño previo:** `docs/plan_fase6.md`, escrito antes de correr el backtest del monitor (incluye la regla del monitor y lo que esta fase **no** es).
 
 ---
@@ -23,7 +23,7 @@ Convertí el análisis en una demostración de ingeniería **local**: un pronós
 
 **El detalle.**
 - El pronóstico usa el panel de hurto a personas de las fases anteriores (19 localidades, meses completos, últimos dos publicados descartados) con la imputación causal de noviembre y diciembre de 2025.
-- Los resultados dependen de una versión concreta del archivo (SHA-256 que empieza por `55098778ff07`, descargada el 2 de diciembre de 2026 UTC). La instantánea comprimida está en `.gitignore`: si el servidor cambia y se pierde la copia local, esa versión no se puede reconstruir; sí se conserva el manifiesto con el hash.
+- Los resultados dependen de una versión concreta del archivo (SHA-256 que empieza por `55098778ff07`, descargada el 2 de diciembre de 2026 UTC). La instantánea comprimida está versionada en `data/raw/snapshots/`, junto con el manifiesto y el hash, así que esa versión se puede reconstruir.
 - Problemas heredados: el dato es registro, no delito (Fases 4-5); el último mes publicado puede estar incompleto (por eso se descarta); el pronóstico es de una sola serie.
 
 ## 4. Qué se sirve
@@ -87,15 +87,15 @@ Convertí el análisis en una demostración de ingeniería **local**: un pronós
 - **Métricas:** valores conocidos de pinball, cobertura y Wilson.
 - **Monitor:** serie estable sin alarmas, caída de nivel con alarma en el mes, causalidad (perturbar el futuro y solo el mes `t`), frescura, y **puntajes calculados a mano** (mediana, MAD, piso y umbral con valores fijados).
 - **Servicio y API:** estructura, orden de cuantiles, una prueba **sintética** de la ventana de calibración (causal, excluye objetivos imputados y desconocidos, respeta el primer origen; corre también en CI), reproducción de la Fase 2 con el dato versionado (se omite solo si falta el archivo normalizado), filtros, tildes y formas Unicode, `h` estricto y errores.
-- **Mutaciones que probé en una copia:** quitar el `shift(1)` del monitor, hacer que la ventana incluya el mes `t`, subir k a 6, fuga `j_max = i` en la calibración, `k+1` en el cuantil conformal, no excluir imputados y una fuga en la base de las features. Las 7 hacen fallar al menos una prueba (algunas solo con el dato real; el repositorio incluye el dato normalizado, así que también corren en CI).
+- **Mutaciones (reproducibles con `scripts/13_mutaciones.py`, que trabaja en una copia y escribe `reports/mutaciones.csv`):** quitar el `shift(1)` del monitor, hacer que la ventana incluya el mes `t`, subir k a 6, fuga `j_max = i` en la calibración, `k+1` en el cuantil conformal, no excluir imputados y una fuga en la base de las features. Las 7 hacen fallar al menos una prueba (algunas solo con el dato real; el repositorio incluye el dato normalizado, así que también corren en CI).
 - Qué **no** cubren: la ingesta (red), los scripts de las fases ni los modelos LightGBM. Son pruebas de las piezas, no del proyecto completo.
 
 ## 7. Entorno y CI
 
-**La idea.** Dejar el proyecto listo para correr pruebas en una máquina limpia, sin haberlo podido comprobar.
+**La idea.** Dejar el proyecto listo para correr pruebas en una máquina limpia, con una primera ejecución en GitHub que pasó (ver arriba).
 
 **El detalle.**
-- `pytest.ini` apunta a `src/`; `.gitignore` excluye solo el archivo crudo grande (el dato procesado y el snapshot sí se versionan para poder reproducir).
+- `pytest.ini` (opcional, por si alguien instala `pytest`) apunta a `src/`; `.gitignore` excluye solo el archivo crudo grande (el dato procesado y el snapshot sí se versionan para poder reproducir).
 - `.github/workflows/ci.yml` instala `requirements.txt` y corre `unittest` en Python 3.12. **No se había ejecutado al escribir este informe (después pasó en GitHub, Python 3.12, 35 pruebas OK):** localmente uso Python 3.14 y entonces no había repositorio remoto. La prueba de reproducción de la Fase 2 usa el dato normalizado que ahora sí está versionado, así que debería correr en CI; además hay una prueba sintética de la ventana de calibración que no depende del dato.
 
 ## 8. Lo que concluyo y lo que no
@@ -104,7 +104,7 @@ Convertí el análisis en una demostración de ingeniería **local**: un pronós
 
 **El detalle. Concluyo:** el pronóstico se recalcula desde el dato, coincide con el backtest de la Fase 2 en el origen probado, y las piezas críticas tienen pruebas. El monitor detecta cambios bruscos como los de 2020 y 2025.
 
-**No puedo afirmar:** que sea apto para producción; que el monitor funcione bien sobre eventos distintos de los dos conocidos; que el CI pase en GitHub; que las advertencias basten para que un tercero use la salida sin malinterpretarla.
+**No puedo afirmar:** que sea apto para producción; que el monitor funcione bien sobre eventos distintos de los dos conocidos; que el CI siga pasando con otras versiones de Python o de las dependencias; que las advertencias basten para que un tercero use la salida sin malinterpretarla.
 
 ## 9. Cómo reproducir
 

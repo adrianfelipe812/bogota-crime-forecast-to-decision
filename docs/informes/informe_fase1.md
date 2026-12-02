@@ -128,7 +128,7 @@ Importancia por ganancia (modelo de la mediana, ajuste final): mes (seno) 13,6 %
 ## 7. Qué concluyo
 
 1. **Para el pronóstico puntual a 1–6 meses, la media móvil de 3 meses sigue siendo la referencia.** El modelo global no la supera con evidencia suficiente.
-2. **El problema principal es la calibración, no el error medio.** Los intervalos del modelo cubren entre 53 % y 66 % según el horizonte (66 % a 53 % para `lgbm_cruzado`; 67 % a 60 % para `lgbm_propio`) frente a un 80 % nominal. Condicionar en las variables da intervalos de la mitad de ancho que no se sostienen fuera de muestra; no distingo sobreajuste de deriva o cambio de régimen.
+2. **El problema principal es la calibración, no el error medio.** Los intervalos del modelo cubren entre 53 % y 67 % según el horizonte (66 % a 53 % para `lgbm_cruzado`; 67 % a 60 % para `lgbm_propio`) frente a un 80 % nominal. Condicionar en las variables da intervalos de la mitad de ancho que no se sostienen fuera de muestra; no distingo sobreajuste de deriva o cambio de régimen.
 3. **La barra para la Fase 2 es `base_prob_centrado`**: pronóstico igual a la media móvil, cobertura de 87,5 %, pinball de 36,0. Un método nuevo debe lograr cobertura cercana a 80 % con intervalos más angostos.
 4. Las señales de otros delitos tienen una tendencia a ayudar (91–93 % de los remuestreos), con IC que incluyen el cero.
 

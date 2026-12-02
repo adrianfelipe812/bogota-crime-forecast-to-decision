@@ -2,7 +2,7 @@
 
 **Proyecto:** Seguridad en Bogotá: del pronóstico a la decisión
 **Autor:** Adrian Felipe Grateron Ramirez
-**Estado:** versión 2, corregida tras revisión independiente (Opus 5.5) · Fase 4 de 6
+**Estado:** versión 2, corregida tras revisión independiente · Fase 4 de 6
 **Diseño previo:** `docs/plan_fase4.md`, escrito antes de correr el script de la fase (incluye lo que ya había visto de los datos).
 
 ---

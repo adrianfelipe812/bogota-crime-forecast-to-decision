@@ -1,10 +1,12 @@
 """Figuras finales del proyecto (estilo unico; lee los CSV de reports/ y el panel).
 
     $env:PYTHONPATH="src;."; python scripts/10_figuras_finales.py     ->  reports/figuras/fig01..fig10_*.png
+    $env:FIG_TEMA="scj"; python scripts/10_figuras_finales.py          ->  reports/figuras_presentacion/ (paleta de la SDSCJ)
 
 Paleta: referencia validada de la habilidad dataviz (azul #257de0, naranja #f47230, aqua #00b894; neutros para el resto).
 Cada figura lleva titulo con la conclusion y subtitulo con la salvedad principal. Etiquetas directas, sin leyendas redundantes.
 """
+import os
 from pathlib import Path
 
 import matplotlib
@@ -18,10 +20,16 @@ from seguridad.panel import imputar_anomalia, panel_mensual
 
 RAIZ = Path(__file__).resolve().parents[1]
 REP = RAIZ / "reports"
-OUT = REP / "figuras"
+TEMA = os.environ.get("FIG_TEMA", "dataviz")
+OUT = REP / ("figuras_presentacion" if TEMA == "scj" else "figuras")
 OUT.mkdir(exist_ok=True)
 
 AZUL, NARANJA, AQUA, ROJO = "#257de0", "#f47230", "#00b894", "#ec4647"
+TERC = AQUA                                  # tercera categoria (solo en la figura de colas)
+if TEMA == "scj":
+    # Paleta institucional de la SDSCJ (variables CSS de scj.gov.co): rosa #D13064 y azul GOV.CO #3366CC como series
+    # (validadas: CVD dE 16,8 / visión normal 29,4); vino #5C182E solo para alertas y texto de énfasis; neutros para el resto.
+    AZUL, NARANJA, AQUA, ROJO, TERC = "#D13064", "#3366CC", "#3366CC", "#5C182E", "#8a8f96"
 TXT, TXT2, GRID, BASE, GRIS = "#191919", "#666666", "#e7e7e7", "#c2c2c2", "#9aa0a6"
 plt.rcParams.update({
     "font.family": ["Segoe UI", "DejaVu Sans"], "font.size": 10, "axes.edgecolor": BASE, "axes.labelcolor": TXT2,
@@ -214,7 +222,7 @@ fig, ax = marco("Sin 2020-21, la referencia cubre 80 % solo porque dos errores s
                 "Reales por debajo de q10, dentro del intervalo y por encima de q90 (nominal: 10 % / 80 % / 10 %).", h=3.3)
 filas = [("Con 2020-21 en el historial", sc.loc["con_choque"]), ("Sin 2020-21", sc.loc["sin_choque"])]
 for i, (n, r) in enumerate(filas):
-    partes = [(r.bajo_q10, NARANJA, "bajo q10"), (r.cobertura_80, AZUL, "dentro"), (r.sobre_q90, AQUA, "sobre q90")]
+    partes = [(r.bajo_q10, NARANJA, "bajo q10"), (r.cobertura_80, AZUL, "dentro"), (r.sobre_q90, TERC, "sobre q90")]
     x0 = 0
     for v, c, lab in partes:
         ax.barh(i, v - .004, left=x0 + .002, color=c, height=.55)

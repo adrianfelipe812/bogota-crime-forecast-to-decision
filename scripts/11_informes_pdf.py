@@ -1,4 +1,4 @@
-"""Genera un PDF por informe (docs/informes/*.md, model_card, README.en) en docs/pdf/.
+"""Genera un PDF por informe (docs/informes/*.md, guia_lenguaje_natural, model_card, README.en) en docs/pdf/.
 
 Markdown -> HTML (mistune, con tablas) -> PDF con Edge o Chrome sin interfaz.
 No instala nada. Si no hay navegador, deja el HTML en docs/pdf/ y avisa.

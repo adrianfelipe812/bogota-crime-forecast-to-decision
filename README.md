@@ -1,5 +1,7 @@
 # Seguridad en Bogotá: del pronóstico a la decisión
 
+Portafolio de **Adrian Felipe Grateron Ramirez** · [English summary](README.en.md)
+
 [![ci](https://github.com/adrianfelipe812/bogota-crime-forecast-to-decision/actions/workflows/ci.yml/badge.svg)](https://github.com/adrianfelipe812/bogota-crime-forecast-to-decision/actions/workflows/ci.yml)
 
 Proyecto de portafolio. La pregunta no es "¿cuánto hurto habrá?", sino
@@ -13,6 +15,8 @@ reforzando un sesgo de registro?"**
 
 **Datos:** hurto a personas registrado por la SDSCJ/SIEDCO, 19 localidades de Bogotá, 104 meses (2018-01 a 2026-08), descarga automática por URL.
 **Si no eres técnico:** empieza por la [guía en lenguaje natural](docs/guia_lenguaje_natural.md) ([PDF](docs/pdf/guia_lenguaje_natural.pdf)).
+
+**Presentación de resultados (14 diapositivas, con guion de qué decir en cada una):** [PDF](docs/presentacion/presentacion_resultados.pdf) · [PPTX](docs/presentacion/presentacion_resultados.pptx) · [guion](docs/presentacion/guion_presentacion.md). Usa la paleta de la SDSCJ; es un proyecto independiente de portafolio, no un producto oficial de la entidad.
 **Lectura rápida:** [informe final](docs/informes/informe_final.md) ([PDF](docs/pdf/informe_final.pdf)) · [ficha del modelo](docs/model_card.md) · [decisiones de diseño](docs/adr/).
 
 ![Serie histórica](reports/figuras/fig01_serie_historica.png)
@@ -42,7 +46,7 @@ reforzando un sesgo de registro?"**
 | 3 | Asignación de recursos bajo incertidumbre (reparto proporcional y estocástico, con presupuesto fijo) | Pasar de predicción a decisión |
 | 4 | Auditoría de sesgo: subregistro, rezago de reporte y ciclo de retroalimentación | Ética y pensamiento crítico |
 | 5 | Evaluación causal del confinamiento de 2020: contrafactual con placebo en el tiempo (control sintético y DiD no aplican: no hay unidad sin tratar) | Inferencia causal y sus límites |
-| 6 | Servicio: API + monitoreo de drift + dashboard + tests + CI | Ingeniería básica: servicio, pruebas, monitoreo (demostración local) |
+| 6 | Servicio: API + monitoreo de deriva + tablero + pruebas + CI | Ingeniería básica: servicio, pruebas, monitoreo (demostración local) |
 
 ## Decisión de diseño importante (límite del dato)
 
@@ -55,7 +59,7 @@ granularidad que no existe.
 
 ## Criterios de rigor (criterios de aceptación)
 
-- Validación con ventanas móviles (`rolling origin`), nunca split aleatorio.
+- Validación de origen móvil (*rolling origin*), nunca partición aleatoria.
 - Todo modelo se compara contra baselines fuertes (media móvil, naive, ETS) y con incertidumbre de la diferencia (bootstrap por bloques).
 - Métricas probabilísticas (pinball / cobertura), no solo MAE.
 - Tratamiento explícito del rezago de reporte: se descartan los dos últimos meses publicados.
@@ -131,15 +135,15 @@ pip install -r requirements.txt
 $env:PYTHONPATH="src;."
 python scripts/run_all.py                 # fases 0-6, figuras y pruebas (~9 min, casi todo en los scripts 01 y 02)
 pip install -r requirements-docs.txt      # opcional, para PDFs y notebooks
-python scripts/run_all.py --docs          # además regenera PDFs (necesita Edge o Chrome) y notebooks
+python scripts/run_all.py --docs          # además regenera PDFs (necesita Edge o Chrome), notebooks y la prueba de mutaciones
 ```
 
 ## Cómo se hizo (transparencia)
 
-Trabajé con Claude Code como asistente de programación y redacción. Yo definí la pregunta, las decisiones y los criterios; las fases 2 a 6 tienen un plan escrito antes de ver resultados (`docs/plan_fase*.md`) y fue revisada por un agente independiente distinto del que escribió el código. Esas instrucciones de trabajo están en `.claude/skills/`. Los números de los informes salen de archivos en `reports/` regenerables con los scripts (salvo una tabla de la Fase 0 apoyada en cifras que imprimí al comparar dos versiones del archivo).
+Trabajé con Claude Code como asistente de programación y redacción. Yo definí la pregunta, las decisiones y los criterios; las fases 2 a 6 tienen un plan escrito antes de ver resultados (`docs/plan_fase*.md`) y cada fase fue revisada por un agente independiente distinto del que escribió el código. Esas instrucciones de trabajo están en `.claude/skills/`. Los números de los informes salen de archivos en `reports/` regenerables con los scripts (salvo una tabla de la Fase 0 apoyada en cifras que imprimí al comparar dos versiones del archivo).
 
 ## Estado de verificación
 
-- 35 pruebas unitarias pasan localmente (Python 3.14). 7 mutaciones deliberadas del código fueron detectadas (ejercicio manual, sin script guardado).
+- 35 pruebas unitarias pasan localmente (Python 3.14). 7 de 7 mutaciones deliberadas del código se detectan (`python scripts/13_mutaciones.py`, resultado en `reports/mutaciones.csv`).
 - El flujo de CI (`.github/workflows/ci.yml`, Python 3.12) se ejecutó en GitHub el 2 de diciembre de 2026 y pasó (35 pruebas OK). Es un solo run; aún no hay historial de ejecuciones.
 - Licencia: MIT para el código y los textos (ver `LICENSE`); los datos se rigen por los términos de la SDSCJ.

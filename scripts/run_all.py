@@ -16,7 +16,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
 SCRIPTS = sorted(p for p in (RAIZ / "scripts").glob("[0-9][0-9]_*.py"))
-DOCS = ("11", "12")   # PDFs y notebooks: necesitan requirements-docs.txt, solo con --docs
+DOCS = ("11", "12", "13", "14")   # PDFs, notebooks, mutaciones y presentacion (requirements-docs.txt): solo con --docs
 
 
 def correr(cmd):
@@ -30,7 +30,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--solo", nargs="*", help="prefijos numericos de scripts a correr (p. ej. 05 10)")
     ap.add_argument("--sin-pruebas", action="store_true")
-    ap.add_argument("--docs", action="store_true", help="tambien genera PDFs y notebooks (requirements-docs.txt)")
+    ap.add_argument("--docs", action="store_true", help="tambien genera PDFs, notebooks y la prueba de mutaciones (requirements-docs.txt)")
     a = ap.parse_args()
     lista = [s for s in SCRIPTS if (not a.solo or s.name[:2] in a.solo) and (a.docs or a.solo or s.name[:2] not in DOCS)]
     resumen = []

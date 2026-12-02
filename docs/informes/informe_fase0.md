@@ -72,7 +72,7 @@ Tres escenarios sobre las mismas reglas, porque la falla de registro de noviembr
 | Naive | 0,889 | 0,833 | 0,795 | 21,7 % | 19,8 % | 18,9 % |
 | ETS amortiguado | 0,893 | 0,828 | 0,800 | 22,1 % | 20,0 % | 19,1 % |
 | Media móvil 12 meses | 0,868 | 0,815 | 0,837 | 21,2 % | 19,3 % | 19,9 % |
-| Nivel × perfil estacional | 0,916 | 0,854 | 0,868 | 22,5 % | 20,4 % | 20,7 % |
+| Nivel × perfil estacional (`deriva_estacional`) | 0,916 | 0,854 | 0,868 | 22,5 % | 20,4 % | 20,7 % |
 | Naive estacional | 1,180 | 1,146 | 1,146 | 29,3 % | 27,6 % | 27,6 % |
 
 **La idea.** El promedio de los últimos 3 meses es la referencia, pero "repetir el último mes" queda muy cerca. Y repetir el patrón del año pasado funciona peor que cualquier otra cosa.
@@ -109,7 +109,7 @@ Tres escenarios sobre las mismas reglas, porque la falla de registro de noviembr
 **La idea.** Esos dos meses se ven como si hubiera casi la mitad de delitos, pero lo más probable es que el sistema dejó de registrar bien. La causa exacta no está confirmada.
 
 **El detalle.** Evidencia:
-- Las 19 localidades caen al mismo tiempo. En noviembre y diciembre de 2025 quedan entre 37 % y 75 % de su nivel promedio de julio a septiembre de 2025 (mediana de 46 % en noviembre y 50 % en diciembre), y en enero de 2026 se recuperan. En noviembre, Santa Fe y Candelaria son las que menos caen; en diciembre, Candelaria y Bosa.
+- Las 19 localidades caen al mismo tiempo. En noviembre y diciembre de 2025 quedan entre 37 % y 75 % de su nivel promedio de julio a septiembre de 2025 (mediana de 46 % en noviembre y 50 % en diciembre; la Fase 4 usa agosto-octubre como referencia y da cifras algo distintas), y en enero de 2026 se recuperan. En noviembre, Santa Fe y Candelaria son las que menos caen; en diciembre, Candelaria y Bosa.
 - También caen otros delitos que dependen de la denuncia (hurto a comercio, delitos sexuales, violencia intrafamiliar, y en menor medida lesiones personales y hurto a residencias), no todos en el mismo mes: violencia intrafamiliar y delitos sexuales caen sobre todo en diciembre (alrededor de 30 % de su nivel previo).
 - Homicidios no muestran caída y el hurto de automotores solo una leve (alrededor de 88 % de su nivel previo en diciembre). La extorsión cae menos y más tarde (alrededor de 77 % en diciembre), así que no es del todo inmune.
 - Ese patrón (varios delitos que dependen de denuncia, con calendario distinto, y delitos duros sin caída) es lo que me lleva a interpretar una falla de captura. **Es una interpretación**, no una prueba.

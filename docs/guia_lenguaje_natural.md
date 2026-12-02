@@ -23,7 +23,7 @@ Este documento cuenta el proyecto como se lo contaría a alguien que no sabe de 
 ### Fase 0: mirar el dato antes de modelar
 **La idea.** Antes de predecir, revisé que el dato fuera confiable y fijé la vara de medir: una predicción muy simple que cualquier modelo debe superar.
 
-**El detalle.** Descarté los dos últimos meses publicados porque siempre llegan incompletos. En noviembre y diciembre de 2025 el registro falló (cayó a casi la mitad) y no sé por qué; los reemplacé con el promedio de los tres meses anteriores, usando solo información que existía en ese momento, y no usé esos meses para evaluar. La vara es la **media móvil de 3 meses** (predecir el promedio de los últimos tres meses): error de 18,0 %.
+**El detalle.** Descarté los dos últimos meses publicados porque el último publicado está incompleto y lo descarto por prudencia. En noviembre y diciembre de 2025 el registro falló (cayó a casi la mitad) y no sé por qué; los reemplacé con el promedio de los tres meses anteriores, usando solo información que existía en ese momento, y no usé esos meses para evaluar. La vara es la **media móvil de 3 meses** (predecir el promedio de los últimos tres meses): error de 18,0 %.
 
 ### Fase 1: ¿un modelo sofisticado la supera?
 **La idea.** Probé un modelo de aprendizaje automático (LightGBM) contra la media móvil. **No la superó.**
@@ -56,7 +56,7 @@ Este documento cuenta el proyecto como se lo contaría a alguien que no sabe de 
 ### Fase 5: ¿qué efecto tuvo el confinamiento de 2020?
 **La idea.** El hurto registrado se desplomó en 2020. Quise estimar cuánto, comparándolo con lo que habría pasado sin confinamiento.
 
-**El detalle.** No hay localidades que no hayan sido afectadas, así que no puedo usar métodos de "grupo de control". Construí un **contrafactual** (el mismo mes de 2019, ajustado por el crecimiento de enero y febrero de 2020) y lo validé con un **placebo**: apliqué el mismo método a 2019, cuando no pasó nada, y el "efecto" falso nunca superó ±12,3 %. En abril de 2020 el efecto fue −77 %, y en diciembre seguía en torno a −40 %. Es una estimación con supuestos, no un experimento.
+**El detalle.** No hay localidades que no hayan sido afectadas, así que no puedo usar métodos de "grupo de control". Construí un **contrafactual** (el mismo mes de 2019, ajustado por el crecimiento de enero y febrero de 2020) y lo validé con un **placebo**: apliqué el mismo método a 2019, en un año sin un choque de esa escala (aunque hubo un paro nacional en noviembre), y el "efecto" falso nunca superó ±12,3 %. En abril de 2020 el efecto fue −77 %, y en diciembre seguía en torno a −40 %. Es una estimación con supuestos, no un experimento.
 
 ![Efecto del confinamiento](../reports/figuras/fig07_efecto_confinamiento.png)
 

@@ -11,7 +11,7 @@ Entregables: (1) pronostico "vivo" reproducible desde el dato actualizado; (2) A
 - **API sin dependencias nuevas:** libreria estandar de Python (`http.server`), JSON. Motivo: `fastapi`/`uvicorn` no estan instalados y no
   quiero modificar el entorno sin pedirlo. Costo: menos funciones (sin validacion automatica ni documentacion generada). La logica vive en
   una funcion pura `responder(ruta)` que se prueba sin red.
-- **Pruebas:** escritas con `unittest` (`pytest` no esta instalado localmente) porque `pytest` no esta instalado localmente; se ejecutan con
+- **Pruebas:** escritas con `unittest` porque `pytest` no esta instalado localmente; se ejecutan con
   `python -m unittest`. El CI usa `unittest` (ajustado despues; ver informe).
 - **Modelo servido:** la media movil de 3 meses con intervalos conformales de la Fase 2 (`mm3_conformal`, ventana de 24 origenes, 80 %). No se
   sirve el modelo LightGBM: no supero a la media movil (Fases 1-2).
@@ -35,6 +35,7 @@ Parametros (18, 4, 0,02) fijados aqui, antes de ver su comportamiento. El piso d
 2. **Pruebas:** de 29 a 35 tras la revision (puntajes del monitor calculados a mano, prueba sintetica de la ventana de calibracion, tildes/Unicode y `h` estricto en la API); se elimino una prueba tautologica.
 3. **API:** se agrego normalizacion de tildes, `h` estricto, candado de cache y error 500 sin detalles; `pronostico_vivo()` ya no recibe parametros.
 4. **Tablero:** se agregaron los meses provisionales y la marca de la falla de nov-dic 2025.
+5. **Advertencias:** la version final de `servicio.ADVERTENCIAS` trae cuatro (dato registrado; cobertura validada con su caida de 2023; calibracion agrupada; media movil vs naive a 1 mes). La advertencia sobre la referencia sin choque quedo solo en los informes, no en la respuesta de la API.
 
 ## Riesgos conocidos
 - Una sola serie y dos eventos conocidos: no se puede estimar bien la tasa de falsos positivos ni la sensibilidad.

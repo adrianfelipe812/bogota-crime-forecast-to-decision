@@ -43,14 +43,14 @@
 
 ![Efecto del confinamiento](../../reports/figuras/fig07_efecto_confinamiento.png)
 
-7. **Fase 6, servicio.** API con la librería estándar, monitor de deriva con regla fijada antes del backtest, tablero estático, 35 pruebas y un flujo de CI. Probé las pruebas con 7 mutaciones y las 7 se detectaron.
+7. **Fase 6, servicio.** API con la librería estándar, monitor de deriva con regla fijada antes del backtest, tablero estático, 35 pruebas y un flujo de CI. Probé las pruebas con 7 mutaciones (`scripts/13_mutaciones.py`) y las 7 se detectan.
 
 ![Monitor de deriva](../../reports/figuras/fig09_monitor.png)
 
 ## 3. Lo que sí puedo afirmar
 
 - Con este dato, **una media móvil de 3 meses es la barra a superar** y ningún modelo probado la superó de forma distinguible del ruido.
-- **Cómo se reparte importa más que qué modelo pronostica**: pasar de parejo a proporcional baja el faltante de ~20 % a 3-5 %.
+- **Cómo se reparte importa más que qué modelo pronostica**: pasar de parejo a proporcional baja el exceso de faltante de ~20 % a 3-5 %.
 - El hurto *registrado* cayó fuerte en 2020; la caída fue mayor en las localidades centrales (Candelaria −85 %, Chapinero −84 %) que en la periferia (San Cristóbal −37 %).
 - Los intervalos calibrados con conformal se acercan más al 80 % que los crudos, pero **no garantizan** el 80 % cuando cambia el régimen (2023).
 
@@ -68,7 +68,7 @@
 
 1. **El CI corrió una vez en GitHub** (Python 3.12) y pasó las 35 pruebas. Localmente uso Python 3.14, así que ahora hay evidencia en dos versiones; sigue siendo un solo run.
 2. **El servicio es una demostración local**: sin autenticación, sin despliegue, sin monitoreo de infraestructura.
-3. El dato depende de la versión del archivo fuente (huella SHA `55098778ff07` para las fases 4 y 5); si la fuente se revisa, algunas cifras cambian.
+3. El dato depende de la versión del archivo fuente (huella SHA `55098778ff07` para todas las fases); si la fuente se revisa, algunas cifras cambian.
 4. La etiqueta de la anomalía de nov-dic 2025 se conoció *ex post*: es justa entre modelos pero optimista para una operación real.
 5. El monitor solo usa meses completos, así que un evento como nov-2025 se detectaría con **al menos 2 meses de retraso**.
 
@@ -84,7 +84,7 @@
 ```powershell
 $env:PYTHONPATH="src;."
 python scripts/run_all.py          # fases 0-6, figuras y pruebas
-python -m unittest discover -s tests
+python -m unittest discover -s tests -t .
 ```
 
 Las fases 2 a 6 tienen su plan (`docs/plan_faseN.md`, escrito antes de ver resultados) y su informe (`docs/informes/informe_faseN.md`). Las decisiones de diseño están en `docs/adr/`.

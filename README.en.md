@@ -5,9 +5,11 @@ Portfolio project by Adrian Felipe Grateron Ramirez. The question is not "how mu
 
 Full reports are written in Spanish (`docs/informes/`, PDFs in `docs/pdf/`). This page is the English summary.
 
+Results presentation (14 slides, in Spanish, with a speaker script): [PDF](docs/presentacion/presentacion_resultados.pdf) · [PPTX](docs/presentacion/presentacion_resultados.pptx) · [script](docs/presentacion/guion_presentacion.md). Independent portfolio project, not an official SDSCJ product.
+
 ## Scope
 
-- **Data:** pickpocketing/street theft ("hurto a personas") recorded by Bogotá's Secretariat of Security (SDSCJ/SIEDCO), 19 localities, 104 months (2018-01 to 2026-08), downloaded automatically from a URL.
+- **Data:** theft from persons / street theft ("hurto a personas") recorded by Bogotá's Secretariat of Security (SDSCJ/SIEDCO), 19 localities, 104 months (2018-01 to 2026-08), downloaded automatically from a URL.
 - **Granularity limit:** locality × month × crime × time of day. No grid cell, planning unit or coordinates, so the decision studied is **monthly resource planning per locality**, not patrol routing.
 - **Validation:** rolling-origin backtesting (39 evaluation origins, 2023-01 to 2026-03, horizons 1-6). No random splits.
 
@@ -43,7 +45,7 @@ MIT for code and text (see `LICENSE`); the data are governed by SDSCJ's terms.
 
 ## Engineering
 
-Python package in `src/seguridad/`, 35 unit tests (7 of 7 deliberate mutations detected), stdlib JSON API, static dashboard, GitHub Actions workflow, ADRs in `docs/adr/`, plan-before-results documents for phases 2-6.
+Python package in `src/seguridad/`, 35 unit tests (7 of 7 deliberate mutations detected, reproducible with `scripts/13_mutaciones.py`), stdlib JSON API, static dashboard, GitHub Actions workflow, ADRs in `docs/adr/`, plan-before-results documents for phases 2-6.
 
 ```powershell
 $env:PYTHONPATH="src;."

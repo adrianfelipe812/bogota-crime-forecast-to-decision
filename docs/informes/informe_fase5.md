@@ -2,7 +2,7 @@
 
 **Proyecto:** Seguridad en Bogotá: del pronóstico a la decisión
 **Autor:** Adrian Felipe Grateron Ramirez
-**Estado:** versión 2, corregida tras revisión independiente (Opus 5.5) · Fase 5 de 6
+**Estado:** versión 2, corregida tras revisión independiente · Fase 5 de 6
 **Diseño previo:** `docs/plan_fase5.md`, escrito antes de correr el script (incluye lo que ya sabía de la serie y lo que el dato no identifica).
 
 ---
@@ -24,7 +24,7 @@ El hurto a personas **registrado** en la ciudad cayó 77 % en abril de 2020 fren
 
 ## 3. Método
 
-**La idea.** Comparo cada mes de 2020 con el mismo mes de 2019, ajustado por cuánto venía creciendo la serie justo antes del choque. Para saber qué diferencia es ruido, repito exactamente el mismo cálculo un año antes, cuando no pasó nada especial.
+**La idea.** Comparo cada mes de 2020 con el mismo mes de 2019, ajustado por cuánto venía creciendo la serie justo antes del choque. Para saber qué diferencia es ruido, repito exactamente el mismo cálculo un año antes, un año sin un choque de esa escala (aunque hubo un paro nacional en noviembre de 2019).
 
 **El detalle.**
 - Contrafactual: `ŷ(i,m) = y(i,m,2019) × g`, con `g` = (enero + febrero de 2020) / (enero + febrero de 2019), de toda la ciudad (el mismo `g` para las 19 localidades). Efecto = `registrado / ŷ − 1`. Datos crudos, sin imputar.

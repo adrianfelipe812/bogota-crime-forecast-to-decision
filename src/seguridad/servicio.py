@@ -1,7 +1,7 @@
 """Pronostico "vivo" (Fase 6): media movil de 3 meses con intervalos conformales de la Fase 2 (mm3_conformal).
 
 No sirve el modelo LightGBM: no supero a la media movil (Fases 1-2). El intervalo del 80 % se calibra con los log-ratios de los
-ultimos 24 origenes cuyo objetivo ya es conocido, agrupando localidades (igual que en la Fase 2).
+ultimas 24 posiciones de origen (unos 22 efectivos) cuyo objetivo ya es conocido, agrupando localidades (igual que en la Fase 2).
 """
 from __future__ import annotations
 
