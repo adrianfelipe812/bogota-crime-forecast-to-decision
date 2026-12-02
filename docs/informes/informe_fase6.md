@@ -96,7 +96,7 @@ Convertí el análisis en una demostración de ingeniería **local**: un pronós
 
 **El detalle.**
 - `pytest.ini` apunta a `src/`; `.gitignore` excluye solo el archivo crudo grande (el dato procesado y el snapshot sí se versionan para poder reproducir).
-- `.github/workflows/ci.yml` instala `requirements.txt` y corre `unittest` en Python 3.12. **No se había ejecutado al escribir este informe (después pasó en GitHub, Python 3.12, 35 pruebas OK):** localmente uso Python 3.14 y no hay repositorio remoto. La prueba de reproducción de la Fase 2 usa el dato normalizado que ahora sí está versionado, así que debería correr en CI; además hay una prueba sintética de la ventana de calibración que no depende del dato.
+- `.github/workflows/ci.yml` instala `requirements.txt` y corre `unittest` en Python 3.12. **No se había ejecutado al escribir este informe (después pasó en GitHub, Python 3.12, 35 pruebas OK):** localmente uso Python 3.14 y entonces no había repositorio remoto. La prueba de reproducción de la Fase 2 usa el dato normalizado que ahora sí está versionado, así que debería correr en CI; además hay una prueba sintética de la ventana de calibración que no depende del dato.
 
 ## 8. Lo que concluyo y lo que no
 
