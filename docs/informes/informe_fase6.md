@@ -9,7 +9,7 @@
 
 ## 1. En una frase
 
-Convertí el análisis en una demostración de ingeniería **local**: un pronóstico que se recalcula desde el dato actualizado, una API mínima, un monitor de deriva con regla fijada de antemano, un tablero estático, 35 pruebas automáticas y un flujo de CI. **No es un servicio en producción**: no hay despliegue, autenticación ni infraestructura, y el CI nunca se ejecutó (aún no se había subido a un repositorio remoto). El monitor detectó los dos eventos conocidos (marzo de 2020 y noviembre de 2025) con una alarma fuera de ellos en 64 meses.
+Convertí el análisis en una demostración de ingeniería **local**: un pronóstico que se recalcula desde el dato actualizado, una API mínima, un monitor de deriva con regla fijada de antemano, un tablero estático, 35 pruebas automáticas y un flujo de CI. **No es un servicio en producción**: no hay despliegue, autenticación ni infraestructura, y el CI no se había ejecutado cuando escribí este informe (después corrió en GitHub y pasó las 35 pruebas). El monitor detectó los dos eventos conocidos (marzo de 2020 y noviembre de 2025) con una alarma fuera de ellos en 64 meses.
 
 ## 2. Para qué sirve esta fase
 
@@ -96,7 +96,7 @@ Convertí el análisis en una demostración de ingeniería **local**: un pronós
 
 **El detalle.**
 - `pytest.ini` apunta a `src/`; `.gitignore` excluye solo el archivo crudo grande (el dato procesado y el snapshot sí se versionan para poder reproducir).
-- `.github/workflows/ci.yml` instala `requirements.txt` y corre `unittest` en Python 3.12. **Nunca se ejecutó:** localmente uso Python 3.14 y no hay repositorio remoto. La prueba de reproducción de la Fase 2 usa el dato normalizado que ahora sí está versionado, así que debería correr en CI; además hay una prueba sintética de la ventana de calibración que no depende del dato.
+- `.github/workflows/ci.yml` instala `requirements.txt` y corre `unittest` en Python 3.12. **No se había ejecutado al escribir este informe (después pasó en GitHub, Python 3.12, 35 pruebas OK):** localmente uso Python 3.14 y no hay repositorio remoto. La prueba de reproducción de la Fase 2 usa el dato normalizado que ahora sí está versionado, así que debería correr en CI; además hay una prueba sintética de la ventana de calibración que no depende del dato.
 
 ## 8. Lo que concluyo y lo que no
 

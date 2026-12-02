@@ -1,5 +1,7 @@
 # Seguridad en Bogotá: del pronóstico a la decisión
 
+[![ci](https://github.com/adrianfelipe812/bogota-crime-forecast-to-decision/actions/workflows/ci.yml/badge.svg)](https://github.com/adrianfelipe812/bogota-crime-forecast-to-decision/actions/workflows/ci.yml)
+
 Proyecto de portafolio. La pregunta no es "¿cuánto hurto habrá?", sino
 **"¿cómo asignar recursos limitados dado un pronóstico incierto, y cómo sé que no estoy
 reforzando un sesgo de registro?"**
@@ -26,7 +28,7 @@ reforzando un sesgo de registro?"**
 
 ![Exceso de faltante por política](reports/figuras/fig05_asignacion.png)
 
-**Límites que conviene saber antes de leer más:** el dato es registro, no delito; no mido delito evitado sino pérdida de planeación; el servicio es una demostración local; el CI está escrito pero nunca se ejecutó en GitHub (se verificará con el primer push).
+**Límites que conviene saber antes de leer más:** el dato es registro, no delito; no mido delito evitado sino pérdida de planeación; el servicio es una demostración local; el CI corrió en GitHub (Python 3.12) y pasó las 35 pruebas.
 
 **Reproducir:** `$env:PYTHONPATH="src;."; python scripts/run_all.py` (corre las fases 0-6, las figuras y las pruebas).
 
@@ -97,7 +99,7 @@ tests/           pruebas (unittest)
       no es control sintético ni DiD. Sin el periodo del choque, la cobertura de la referencia de las Fases 1-2 baja de 87,5 % a 79,5 %.
 - [x] Fase 6 - Servicio, monitoreo, pruebas y CI: [informe](docs/informes/informe_fase6.md) (versión 2, revisada).
       Demostración local, no producción: pronóstico vivo (media móvil + conformal), API mínima, monitor de deriva
-      (detecta mar-2020 y nov-2025; 1 alarma fuera de eventos en 64 meses), tablero estático y 35 pruebas. El CI nunca se ejecutó en GitHub.
+      (detecta mar-2020 y nov-2025; 1 alarma fuera de eventos en 64 meses), tablero estático y 35 pruebas. El CI pasa en GitHub.
 
 ## Actualizar los datos
 
@@ -139,5 +141,5 @@ Trabajé con Claude Code como asistente de programación y redacción. Yo defin�
 ## Estado de verificación
 
 - 35 pruebas unitarias pasan localmente (Python 3.14). 7 mutaciones deliberadas del código fueron detectadas (ejercicio manual, sin script guardado).
-- El flujo de CI (`.github/workflows/ci.yml`, Python 3.12) **todavía no se ha ejecutado en GitHub**; se verificará con el primer push.
+- El flujo de CI (`.github/workflows/ci.yml`, Python 3.12) se ejecutó en GitHub el 2 de diciembre de 2026 y pasó (35 pruebas OK). Es un solo run; aún no hay historial de ejecuciones.
 - Licencia: MIT para el código y los textos (ver `LICENSE`); los datos se rigen por los términos de la SDSCJ.

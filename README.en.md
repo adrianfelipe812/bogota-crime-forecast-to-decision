@@ -31,7 +31,7 @@ Full reports are written in Spanish (`docs/informes/`, PDFs in `docs/pdf/`). Thi
 - Recorded cases are not crime itself.
 - I measure planning loss (recorded demand left unserved), not crime prevented.
 - The cause of the Nov-Dec 2025 registration failure is unconfirmed.
-- The service is a local demo (no auth, no deployment). The CI workflow has never run on GitHub.
+- The service is a local demo (no auth, no deployment). The CI workflow ran on GitHub (Python 3.12) and passed all 35 tests.
 
 ## How it was made
 

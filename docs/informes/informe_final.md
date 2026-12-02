@@ -66,7 +66,7 @@
 
 ## 5. Riesgos y advertencias antes de usarlo
 
-1. **El CI nunca se ejecutó** en GitHub. Localmente corro con Python 3.14; el flujo usa 3.12. Es una prueba indirecta.
+1. **El CI corrió una vez en GitHub** (Python 3.12) y pasó las 35 pruebas. Localmente uso Python 3.14, así que ahora hay evidencia en dos versiones; sigue siendo un solo run.
 2. **El servicio es una demostración local**: sin autenticación, sin despliegue, sin monitoreo de infraestructura.
 3. El dato depende de la versión del archivo fuente (huella SHA `55098778ff07` para las fases 4 y 5); si la fuente se revisa, algunas cifras cambian.
 4. La etiqueta de la anomalía de nov-dic 2025 se conoció *ex post*: es justa entre modelos pero optimista para una operación real.

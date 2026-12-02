@@ -103,4 +103,4 @@ Este documento cuenta el proyecto como se lo contaría a alguien que no sabe de 
 
 ## 7. Cómo lo hice
 
-Trabajé con Claude Code como asistente de programación y redacción. Yo definí la pregunta y los criterios; cada fase fue revisada por un agente independiente del que escribió el código. Los números de los informes salen de archivos en `reports/` que se regeneran con los scripts. El flujo de CI está escrito pero se verifica con el primer push a GitHub.
+Trabajé con Claude Code como asistente de programación y redacción. Yo definí la pregunta y los criterios; cada fase fue revisada por un agente independiente del que escribió el código. Los números de los informes salen de archivos en `reports/` que se regeneran con los scripts. El flujo de CI corrió en GitHub (Python 3.12) y pasó las 35 pruebas.
