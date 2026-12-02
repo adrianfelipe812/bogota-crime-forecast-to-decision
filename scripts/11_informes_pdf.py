@@ -15,7 +15,7 @@ import mistune
 
 RAIZ = Path(__file__).resolve().parents[1]
 SALIDA = RAIZ / "docs" / "pdf"
-FUENTES = sorted((RAIZ / "docs" / "informes").glob("*.md")) + [RAIZ / "docs" / "model_card.md", RAIZ / "README.en.md"]
+FUENTES = sorted((RAIZ / "docs" / "informes").glob("*.md")) + [RAIZ / "docs" / "guia_lenguaje_natural.md", RAIZ / "docs" / "model_card.md", RAIZ / "README.en.md"]
 NAVEGADORES = [r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
                r"C:\Program Files\Microsoft\Edge\Application\msedge.exe",
                r"C:\Program Files\Google\Chrome\Application\chrome.exe"]

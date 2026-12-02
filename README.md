@@ -10,6 +10,7 @@ reforzando un sesgo de registro?"**
 ## En una página
 
 **Datos:** hurto a personas registrado por la SDSCJ/SIEDCO, 19 localidades de Bogotá, 104 meses (2018-01 a 2026-08), descarga automática por URL.
+**Si no eres técnico:** empieza por la [guía en lenguaje natural](docs/guia_lenguaje_natural.md) ([PDF](docs/pdf/guia_lenguaje_natural.pdf)).
 **Lectura rápida:** [informe final](docs/informes/informe_final.md) ([PDF](docs/pdf/informe_final.pdf)) · [ficha del modelo](docs/model_card.md) · [decisiones de diseño](docs/adr/).
 
 ![Serie histórica](reports/figuras/fig01_serie_historica.png)
